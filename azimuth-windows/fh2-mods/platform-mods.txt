@@ -1,0 +1,4 @@
+﻿# What the MODS tab remembers about each mod (DLL, name, version, description, GitHub repo, offline only).
+|members	A line that starts DLL|Name is a mod that DLL loads.
+FH2MP.dll	FH2MP	1.5.2	Forza Horizon 2 online on the FH2MP servers: Free Roam, Road Trip, Rivals, Car Clubs and more. Start the game from the FH2MP launcher to play online.	Charelene/FH2MP	0
+FH2Mouse.dll	FH2 Mouse & Keyboard	1.5.1	Drive with the keyboard, point at things in the menus and click them, drag the map, turn the garage camera, place decals with the keyboard, and fly the photo mode camera, all without picking up a controller.	qiangqiang101/FH2-MouseKeyboard	0

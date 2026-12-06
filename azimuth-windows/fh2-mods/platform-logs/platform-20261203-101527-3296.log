@@ -1,0 +1,189 @@
+10:15:27.411 FH2 Mod Platform 2.9.1 (API 11) in H:\azimuth-windows
+10:15:27.411 loaded as DWrite.dll
+10:15:27.411 session 20261203-101527-3296: started 2026-12-03 10:15:27, process 3296; this log is kept as fh2-mods\platform-logs\platform-20261203-101527-3296.log
+10:15:27.411 game folder H:\Forza Horizon 2\Mount
+10:15:27.411 media overrides: Extra Options is here, so mediaoverride is left to it
+10:15:27.411 media overrides: the platform's files go to mediaoverride for this whole session
+10:15:27.434 car packs: Extra Options is H:\azimuth-windows\WINMM.dll (version 0.6.1, PE time stamp 0xCB51B40C (2078-02-03 15:55 UTC), 1020416 bytes); its status now: "Not initialized"
+10:15:27.435 car packs: FH2MP is in this Azimuth folder but has no session to play online with, so this game is offline and the packs can be read; started from the FH2MP launcher, they aren't
+10:15:27.436 car packs: Extra Options' media overrides are on (EnableMediaOverrides in FH2_ExtraOptions.ini), and it has 1 mod(s) of its own with a media folder, turned on
+10:15:27.436 car packs: Extra Options is loaded and fh2-cars has no pack, so there's nothing to read with it
+10:15:27.436 Language: mods' text starts in English (en), the game's language last time, and follows the game's own once it has picked it
+10:15:27.438 loaded FH2MP.dll 1.5.2
+10:15:27.438 loaded FH2Mouse.dll
+10:15:27.439 [FH2 Mouse & Keyboard] 1.5.1 registered
+10:15:27.440 [FH2 Mouse & Keyboard] update available: 1.6.0 (github.com/qiangqiang101/FH2-MouseKeyboard/releases)
+10:15:27.440 [FH2 Mouse & Keyboard] translation: German (de), 112 strings
+10:15:27.440 [FH2 Mouse & Keyboard] translation: Spanish (Spain) (es-ES), 112 strings
+10:15:27.441 [FH2 Mouse & Keyboard] translation: Spanish (Mexico) (es-MX), 112 strings
+10:15:27.441 [FH2 Mouse & Keyboard] translation: French (fr), 112 strings
+10:15:27.441 [FH2 Mouse & Keyboard] translation: Italian (it), 112 strings
+10:15:27.442 [FH2 Mouse & Keyboard] translation: Japanese (ja), 112 strings
+10:15:27.443 [FH2 Mouse & Keyboard] translation: Korean (ko), 112 strings
+10:15:27.443 [FH2 Mouse & Keyboard] translation: Dutch (nl), 112 strings
+10:15:27.443 [FH2 Mouse & Keyboard] translation: Polish (pl), 112 strings
+10:15:27.443 [FH2 Mouse & Keyboard] translation: Brazilian Portuguese (pt-BR), 112 strings
+10:15:27.444 [FH2 Mouse & Keyboard] translation: Russian (ru), 112 strings
+10:15:27.444 [FH2 Mouse & Keyboard] translation: Traditional Chinese (zh-Hant), 112 strings
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Keyboard controls
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Keyboard icons
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Mouse hover selects
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Mouse free look
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Mouse free look sensitivity
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Keyboard preset
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Gas
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Brake / reverse
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Steer left
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Steer right
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Handbrake
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Shift up
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Shift down
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Clutch
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Change camera
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Look back
+10:15:27.471 [FH2 Mouse & Keyboard] MODS row: Look left
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Look right
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Rewind
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Map
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Photo mode
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Previous station
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Next station
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Telemetry
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Enter garage (prompts)
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Left indicator
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Right indicator
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Hazard lights
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Headlights
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Pause
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Menu: select
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Menu: back
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Menu: up
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Menu: down
+10:15:27.472 [FH2 Mouse & Keyboard] MODS row: Menu: left
+10:15:27.473 [FH2 Mouse & Keyboard] MODS row: Menu: right
+10:15:27.473 [FH2 Mouse & Keyboard] MODS row: Menu: previous tab
+10:15:27.473 [FH2 Mouse & Keyboard] MODS row: Menu: next tab
+10:15:27.473 [FH2 Mouse & Keyboard] MODS row: Menu: X button
+10:15:27.473 [FH2 Mouse & Keyboard] MODS row: Menu: Y button
+10:15:27.473 [FH2 Mouse & Keyboard] MODS row: Menu: View button
+10:15:27.473 [FH2 Mouse & Keyboard] MODS row: Menu: left trigger
+10:15:27.473 [FH2 Mouse & Keyboard] MODS row: Menu: right trigger
+10:15:27.473 [FH2 Mouse & Keyboard] MODS row: Menu: left stick click
+10:15:27.473 [FH2 Mouse & Keyboard] MODS row: Menu: right stick click
+10:15:27.485 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_09.swatchbin (4179 bytes)
+10:15:27.514 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_09_Large.swatchbin (65619 bytes)
+10:15:27.527 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_0D.swatchbin (7251 bytes)
+10:15:27.604 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_0D_Large.swatchbin (114771 bytes)
+10:15:27.616 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_0D_Sq.swatchbin (4179 bytes)
+10:15:27.627 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_0D_Sq_Large.swatchbin (65619 bytes)
+10:15:27.636 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_1B.swatchbin (4179 bytes)
+10:15:27.645 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_1B_Large.swatchbin (65619 bytes)
+10:15:27.688 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_20.swatchbin (7251 bytes)
+10:15:27.710 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_20_Large.swatchbin (114771 bytes)
+10:15:27.732 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_20_Sq.swatchbin (4179 bytes)
+10:15:27.744 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_20_Sq_Large.swatchbin (65619 bytes)
+10:15:27.755 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_21.swatchbin (4179 bytes)
+10:15:27.765 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_21_Large.swatchbin (65619 bytes)
+10:15:27.775 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_22.swatchbin (4179 bytes)
+10:15:27.786 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_22_Large.swatchbin (65619 bytes)
+10:15:27.797 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_25.swatchbin (4179 bytes)
+10:15:27.809 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_25_Large.swatchbin (65619 bytes)
+10:15:27.820 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_26.swatchbin (4179 bytes)
+10:15:27.830 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_26_Large.swatchbin (65619 bytes)
+10:15:27.840 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_27.swatchbin (4179 bytes)
+10:15:27.895 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_27_Large.swatchbin (65619 bytes)
+10:15:27.905 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_28.swatchbin (4179 bytes)
+10:15:27.925 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_28_Large.swatchbin (65619 bytes)
+10:15:27.938 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_41.swatchbin (4179 bytes)
+10:15:27.951 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_41_Large.swatchbin (65619 bytes)
+10:15:27.963 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_43.swatchbin (4179 bytes)
+10:15:27.971 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_43_Large.swatchbin (65619 bytes)
+10:15:27.999 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_44.swatchbin (4179 bytes)
+10:15:28.020 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_44_Large.swatchbin (65619 bytes)
+10:15:28.042 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_45.swatchbin (4179 bytes)
+10:15:28.063 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_45_Large.swatchbin (65619 bytes)
+10:15:28.074 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_46.swatchbin (4179 bytes)
+10:15:28.085 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_46_Large.swatchbin (65619 bytes)
+10:15:28.097 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_47.swatchbin (4179 bytes)
+10:15:28.127 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_47_Large.swatchbin (65619 bytes)
+10:15:28.139 wrote Main.str for 18 languages (0 key edits, 0 text replacements, title notices)
+10:15:28.139 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_48.swatchbin (4179 bytes)
+10:15:28.151 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_48_Large.swatchbin (65619 bytes)
+10:15:28.163 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_49.swatchbin (4179 bytes)
+10:15:28.205 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_49_Large.swatchbin (65619 bytes)
+10:15:28.217 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_4A.swatchbin (4179 bytes)
+10:15:28.263 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_4A_Large.swatchbin (65619 bytes)
+10:15:28.273 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_4B.swatchbin (4179 bytes)
+10:15:28.286 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_4B_Large.swatchbin (65619 bytes)
+10:15:28.297 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_4C.swatchbin (4179 bytes)
+10:15:28.306 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_4C_Large.swatchbin (65619 bytes)
+10:15:28.318 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_4D.swatchbin (4179 bytes)
+10:15:28.329 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_4D_Large.swatchbin (65619 bytes)
+10:15:28.343 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_50.swatchbin (4179 bytes)
+10:15:28.371 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_50_Large.swatchbin (65619 bytes)
+10:15:28.383 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_51.swatchbin (4179 bytes)
+10:15:28.396 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_51_Large.swatchbin (65619 bytes)
+10:15:28.406 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_52.swatchbin (4179 bytes)
+10:15:28.417 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_52_Large.swatchbin (65619 bytes)
+10:15:28.428 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_53.swatchbin (4179 bytes)
+10:15:28.441 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_53_Large.swatchbin (65619 bytes)
+10:15:28.452 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_54.swatchbin (4179 bytes)
+10:15:28.464 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_54_Large.swatchbin (65619 bytes)
+10:15:28.475 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_56.swatchbin (4179 bytes)
+10:15:28.487 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_56_Large.swatchbin (65619 bytes)
+10:15:28.515 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_57.swatchbin (4179 bytes)
+10:15:28.552 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_57_Large.swatchbin (65619 bytes)
+10:15:28.571 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_58.swatchbin (4179 bytes)
+10:15:28.635 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_58_Large.swatchbin (65619 bytes)
+10:15:28.691 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_59.swatchbin (4179 bytes)
+10:15:28.775 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_59_Large.swatchbin (65619 bytes)
+10:15:28.789 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_5A.swatchbin (4179 bytes)
+10:15:28.803 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_5A_Large.swatchbin (65619 bytes)
+10:15:28.814 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A0.swatchbin (7251 bytes)
+10:15:28.827 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A0_Large.swatchbin (114771 bytes)
+10:15:28.888 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A0_Sq.swatchbin (4179 bytes)
+10:15:28.921 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A0_Sq_Large.swatchbin (65619 bytes)
+10:15:28.940 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A1.swatchbin (7251 bytes)
+10:15:28.953 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A1_Large.swatchbin (114771 bytes)
+10:15:28.965 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A1_Sq.swatchbin (4179 bytes)
+10:15:28.976 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A1_Sq_Large.swatchbin (65619 bytes)
+10:15:28.986 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A2.swatchbin (4179 bytes)
+10:15:29.016 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A2_Large.swatchbin (65619 bytes)
+10:15:29.029 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A3.swatchbin (4179 bytes)
+10:15:29.040 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A3_Large.swatchbin (65619 bytes)
+10:15:29.052 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A4.swatchbin (4179 bytes)
+10:15:29.064 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A4_Large.swatchbin (65619 bytes)
+10:15:29.075 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A5.swatchbin (4179 bytes)
+10:15:29.087 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_A5_Large.swatchbin (65619 bytes)
+10:15:29.098 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_BC.swatchbin (4179 bytes)
+10:15:29.107 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_BC_Large.swatchbin (65619 bytes)
+10:15:29.117 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_BE.swatchbin (4179 bytes)
+10:15:29.129 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_BE_Large.swatchbin (65619 bytes)
+10:15:29.141 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_DB.swatchbin (4179 bytes)
+10:15:29.152 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_DB_Large.swatchbin (65619 bytes)
+10:15:29.166 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_DD.swatchbin (4179 bytes)
+10:15:29.177 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_DD_Large.swatchbin (65619 bytes)
+10:15:29.188 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_UpDown.swatchbin (4179 bytes)
+10:15:29.200 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_UpDown_Large.swatchbin (65619 bytes)
+10:15:29.210 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_LeftRight.swatchbin (4179 bytes)
+10:15:29.223 [FH2 Mouse & Keyboard] replaces media\UI\textures\data_bound\FH2MouseKeys\Key_LeftRight_Large.swatchbin (65619 bytes)
+10:15:29.223 [FH2 Mouse & Keyboard] key icons: 44 pictures, 0 of them from FH2Mouse\KeyIcons
+10:15:29.223 [Platform] command: ui (ui [recent]: what pop-ups are on screen and waiting, and why; Recent pop-ups)
+10:15:29.223 [Pop-ups] pop-ups and tips are off this session: no mod declared pop-ups or tips in fh2mod_init, so the game's notification code is left alone
+10:15:29.320 wrote Main.str for 18 languages (0 key edits, 0 text replacements, title notices)
+10:15:29.335 [Platform] page: Recent pop-ups
+10:15:29.364 [MODS] replaces media\UI\Scenes\Anthem\A_PauseMenu.xaml (174106 bytes)
+10:15:29.389 [MODS] replaces media\stateflow\pause.xml (55839 bytes)
+10:15:29.423 [MODS] replaced media\UI\Scenes\Anthem\A_ModPage_01.xaml (792636 bytes)
+10:15:29.455 [MODS] replaces media\UI\Scenes\Anthem\A_ModPage_02.xaml (13971 bytes)
+10:15:29.510 [MODS] replaces media\UI\Scenes\Anthem\A_ModPage_04.xaml (15850 bytes)
+10:15:29.526 [MODS] replaces media\UI\Scenes\Anthem\A_ModPage_06.xaml (16626 bytes)
+10:15:29.596 [MODS] replaces media\UI\Scenes\Anthem\A_ModOptions.xaml (720760 bytes)
+10:15:29.613 [MODS] replaces media\UI\Scenes\Anthem\A_PauseOptions.xaml (21222 bytes)
+10:15:29.613 [MODS] title screen: where mod settings are, until YOUR MODS is opened
+10:15:29.624 removed the media\UI\Scenes\Anthem\A_Hud.xaml override (MODS no longer replaces it)
+10:15:29.636 [MODS] 45 row(s) from mods, 2 mod(s) on the MODS tab
+10:15:29.636 2 mod(s) loaded
+10:15:44.639 removed the media\UI\Controls\NotificationPopupControl.xaml override (FH2MP no longer replaces it)
+10:15:44.640 removed the media\UI\Scenes\Anthem\AR_OpponentLabel.xaml override (FH2MP no longer replaces it)
+10:15:44.640 removed the media\stateflow\global.xml override (FH2MP no longer replaces it)

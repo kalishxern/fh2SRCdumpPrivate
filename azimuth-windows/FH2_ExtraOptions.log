@@ -1,0 +1,94 @@
+Forza Horizon 2 Extra Options 0.6.1
+OK: requested tweaks applied in memory.
+Enabled=1
+UnlockDLC=1
+OfflineVIP=1
+LocalDrivatarLiveries=1
+MaxDrivatarLiveries=5
+SkipIntro=1
+ShowPlaygroundEvents=0
+CarsNextToHome=1
+MenuTurboIntervalMs=100
+AllRimsCategory=1
+AllEngineSwaps=1
+AllTransmissionSwaps=1
+EnableMarketplace=1
+EnableSocial=1
+EnableClubs=1
+EnableRivals=1
+GetInCarFromPauseMenu=1
+UnlockStormIslandCars=1
+UnlockTreasureMap=1
+DisableParentalLocks=1
+GenerateMissingSaveCommits=1
+FreeCamera=1
+EnableMediaOverrides=1
+UnlockAeroTuning=1
+AutodriveEnabled=1
+AZIMUTH: no missing save commit markers required repair.
+GARAGE: XML parse hook installed; awaiting menu-flow resources.
+FILES: native override hook installed; folders are mounted on the first file lookup outside DLL initialization.
+AUTODRIVE: configurable GPS/AI shortcuts installed; cinematic delay is 3 seconds.
+UPGRADES: virtual All Rims category enabled; database file unchanged.
+WARNING: experimental aero unlock uses Forza aero ranges and can change PI and handling, including at default tuning values.
+VEHICLE: configurable shortcuts enabled; roof hold is 1500 ms and signal hold is 500 ms.
+SETTINGS: Video and HUD menu hooks installed; awaiting menu resources.
+MODS: using mods/Forza Horizon 2; cache in mods/Cache
+AZIMUTH: 1.0.4 initialized for FH2 (1A96545B); native game loader and TLS retained.
+MODS: extraoptions-garagerevving: media addon ready
+MODS: extraoptions-modelfixes: media addon ready
+MODS: extraoptions-weathercontrol: media addon ready
+FILES: mediaoverride > mediapc > mods (last first) > original assets; native folder mounts ready.
+PLUGINS: H:\azimuth-windows\mods\Forza Horizon 2\Extra Options - Garage Revving\plugins\EO_GarageEngineRev.dll | initialized
+PLUGINS: H:\azimuth-windows\mods\Forza Horizon 2\Extra Options - Weather Control\plugins\EO_WeatherControl.dll | initialized
+PLUGINS: H:\azimuth-windows\mods\Forza Horizon 2\Extra Options - Weather Control\plugins\EO_WeatherControl.dll | private media directory ready
+MODS: merged database cache hit; ID plan restored; per-mod edits and validation skipped
+MODS: merged database ready; original SLT unchanged
+DRIVER: player character choices read from the merged DriverModels table.
+FILES: mediaoverride > mediapc > mods (last first) > original assets; native folder mounts ready.
+EVENTS: standalone race career fallbacks ready.
+SHOWCASES: race selection/load flow ready.
+EVENTS: offline race setup flow ready.
+SHOWCASES: race selection/load flow ready.
+GARAGE: ui_screens.xml car_selected exit patched in memory.
+EVENTS: standalone race career fallbacks ready.
+SHOWROOM: Photo Mode preview transitions ready.
+GARAGE: pause.xml car reload/resume sequence patched in memory.
+GARAGE: loading screen and fast-travel arrival animation enabled.
+GARAGE: transition input locks balanced; loading radio resumed.
+GARAGE: direct audio handoff; world-streaming and LOD0 waits removed.
+EVENTS: requesting Cliffside Sprint and Horizon Heats from the race cache.
+GARAGE: pause.xml car reload/resume sequence patched in memory.
+GARAGE: loading screen and fast-travel arrival animation enabled.
+GARAGE: transition input locks balanced; loading radio resumed.
+GARAGE: direct audio handoff; world-streaming and LOD0 waits removed.
+EVENTS: standalone race career fallbacks ready.
+SHOWCASES: race selection/load flow ready.
+EVENTS: standalone race career fallbacks ready.
+SHOWCASES: race selection/load flow ready.
+EVENTS: offline race setup flow ready.
+GARAGE: ui_screens.xml car_selected exit patched in memory.
+SHOWROOM: Photo Mode preview transitions ready.
+EVENTS: supplemental race activation registered; route2251
+EVENTS: supplemental race activation registered; route2301
+GARAGE: native festival activation component ready.
+AUTODRIVE: native controller button reader ready.
+EVENTS: supplemental race hidden; route2301
+EVENTS: supplemental race hidden; route2251
+LOCAL DESIGNS: final free-roam loading gate entered.
+LOCAL DESIGNS: native library enumeration requested.
+LOCAL DESIGNS: enumeration returned slots=1
+LOCAL DESIGNS: indexed designs=1
+LOCAL DESIGNS: newly discovered designs=1
+LOCAL DESIGNS: free-roam instantiated models=4
+LOCAL DESIGNS: free-roam roster models=4
+LOCAL DESIGNS: loading complete; ready designs=0
+GARAGE: native festival activation component ready.
+LOCAL DESIGNS: final free-roam loading gate entered.
+LOCAL DESIGNS: native library enumeration requested.
+LOCAL DESIGNS: enumeration returned slots=1
+LOCAL DESIGNS: indexed designs=1
+LOCAL DESIGNS: newly discovered designs=1
+LOCAL DESIGNS: free-roam instantiated models=4
+LOCAL DESIGNS: free-roam roster models=4
+LOCAL DESIGNS: loading complete; ready designs=0

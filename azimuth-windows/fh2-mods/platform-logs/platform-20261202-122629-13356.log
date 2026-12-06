@@ -1,0 +1,202 @@
+12:26:29.116 FH2 Mod Platform 2.9.1 (API 11) in H:\azimuth-windows
+12:26:29.117 loaded as DWrite.dll
+12:26:29.117 session 20261202-122629-13356: started 2026-12-02 12:26:29, process 13356; this log is kept as fh2-mods\platform-logs\platform-20261202-122629-13356.log
+12:26:29.117 couldn't find the game's Mount folder; game text, file and database changes are off
+12:26:29.117 media overrides: Extra Options is here, so mediaoverride is left to it
+12:26:29.117 media overrides: the platform's files go to mediaoverride for this whole session
+12:26:29.119 car packs: Extra Options is H:\azimuth-windows\WINMM.dll (version 0.6.1, PE time stamp 0xCB51B40C (2078-02-03 15:55 UTC), 1020416 bytes); its status now: "Not initialized"
+12:26:29.130 Language: mods' text starts in English (en), the game's language last time, and follows the game's own once it has picked it
+12:26:29.239 loaded FH2MP.dll 1.5.2
+12:26:29.339 loaded FH2Mouse.dll
+12:26:29.354 [FH2 Mouse & Keyboard] 1.5.1 registered
+12:26:29.355 [FH2 Mouse & Keyboard] translation: German (de), 112 strings
+12:26:29.355 [FH2 Mouse & Keyboard] translation: Spanish (Spain) (es-ES), 112 strings
+12:26:29.355 [FH2 Mouse & Keyboard] translation: Spanish (Mexico) (es-MX), 112 strings
+12:26:29.356 [FH2 Mouse & Keyboard] translation: French (fr), 112 strings
+12:26:29.356 [FH2 Mouse & Keyboard] translation: Italian (it), 112 strings
+12:26:29.356 [FH2 Mouse & Keyboard] translation: Japanese (ja), 112 strings
+12:26:29.356 [FH2 Mouse & Keyboard] translation: Korean (ko), 112 strings
+12:26:29.357 [FH2 Mouse & Keyboard] translation: Dutch (nl), 112 strings
+12:26:29.357 [FH2 Mouse & Keyboard] translation: Polish (pl), 112 strings
+12:26:29.357 [FH2 Mouse & Keyboard] translation: Brazilian Portuguese (pt-BR), 112 strings
+12:26:29.358 [FH2 Mouse & Keyboard] translation: Russian (ru), 112 strings
+12:26:29.358 [FH2 Mouse & Keyboard] translation: Traditional Chinese (zh-Hant), 112 strings
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Keyboard controls
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Keyboard icons
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Mouse hover selects
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Mouse free look
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Mouse free look sensitivity
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Keyboard preset
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Gas
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Brake / reverse
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Steer left
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Steer right
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Handbrake
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Shift up
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Shift down
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Clutch
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Change camera
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Look back
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Look left
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Look right
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Rewind
+12:26:29.393 [FH2 Mouse & Keyboard] MODS row: Map
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Photo mode
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Previous station
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Next station
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Telemetry
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Enter garage (prompts)
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Left indicator
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Right indicator
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Hazard lights
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Headlights
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Pause
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Menu: select
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Menu: back
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Menu: up
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Menu: down
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Menu: left
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Menu: right
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Menu: previous tab
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Menu: next tab
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Menu: X button
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Menu: Y button
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Menu: View button
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Menu: left trigger
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Menu: right trigger
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Menu: left stick click
+12:26:29.394 [FH2 Mouse & Keyboard] MODS row: Menu: right stick click
+12:26:29.447 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_09.swatchbin can't be replaced
+12:26:29.457 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_0D.swatchbin can't be replaced
+12:26:29.471 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_1B.swatchbin can't be replaced
+12:26:29.475 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_20.swatchbin can't be replaced
+12:26:29.478 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_21.swatchbin can't be replaced
+12:26:29.480 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_22.swatchbin can't be replaced
+12:26:29.481 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_25.swatchbin can't be replaced
+12:26:29.482 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_26.swatchbin can't be replaced
+12:26:29.482 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_27.swatchbin can't be replaced
+12:26:29.483 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_28.swatchbin can't be replaced
+12:26:29.483 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_41.swatchbin can't be replaced
+12:26:29.484 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_43.swatchbin can't be replaced
+12:26:29.485 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_44.swatchbin can't be replaced
+12:26:29.485 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_45.swatchbin can't be replaced
+12:26:29.486 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_46.swatchbin can't be replaced
+12:26:29.487 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_47.swatchbin can't be replaced
+12:26:29.487 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_48.swatchbin can't be replaced
+12:26:29.488 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_49.swatchbin can't be replaced
+12:26:29.488 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_4A.swatchbin can't be replaced
+12:26:29.489 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_4B.swatchbin can't be replaced
+12:26:29.490 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_4C.swatchbin can't be replaced
+12:26:29.490 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_4D.swatchbin can't be replaced
+12:26:29.491 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_50.swatchbin can't be replaced
+12:26:29.492 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_51.swatchbin can't be replaced
+12:26:29.493 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_52.swatchbin can't be replaced
+12:26:29.493 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_53.swatchbin can't be replaced
+12:26:29.494 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_54.swatchbin can't be replaced
+12:26:29.495 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_56.swatchbin can't be replaced
+12:26:29.495 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_57.swatchbin can't be replaced
+12:26:29.496 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_58.swatchbin can't be replaced
+12:26:29.496 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_59.swatchbin can't be replaced
+12:26:29.497 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_5A.swatchbin can't be replaced
+12:26:29.500 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_A0.swatchbin can't be replaced
+12:26:29.502 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_A1.swatchbin can't be replaced
+12:26:29.504 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_A2.swatchbin can't be replaced
+12:26:29.505 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_A3.swatchbin can't be replaced
+12:26:29.506 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_A4.swatchbin can't be replaced
+12:26:29.506 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_A5.swatchbin can't be replaced
+12:26:29.507 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_BC.swatchbin can't be replaced
+12:26:29.507 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_BE.swatchbin can't be replaced
+12:26:29.508 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_DB.swatchbin can't be replaced
+12:26:29.509 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_DD.swatchbin can't be replaced
+12:26:29.510 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_UpDown.swatchbin can't be replaced
+12:26:29.511 [FH2 Mouse & Keyboard] set_file: the game folder wasn't found, so media\UI\textures\data_bound\FH2MouseKeys\Key_LeftRight.swatchbin can't be replaced
+12:26:29.511 [FH2 Mouse & Keyboard] key icons: 0 pictures, 0 of them from FH2Mouse\KeyIcons
+12:26:29.511 [Platform] command: ui (ui [recent]: what pop-ups are on screen and waiting, and why; Recent pop-ups)
+12:26:29.511 [Pop-ups] pop-ups and tips are off this session: no mod declared pop-ups or tips in fh2mod_init, so the game's notification code is left alone
+12:26:29.519 [Platform] page: Recent pop-ups
+12:26:29.519 [MODS] the game folder wasn't found; no Mods page or MODS tab
+12:26:29.520 2 mod(s) loaded
+12:26:29.870 [FH2 Mouse & Keyboard] update available: 1.6.0 (github.com/qiangqiang101/FH2-MouseKeyboard/releases)
+12:41:37.991 game: Azimuth started Forza Horizon 2 (the 24 Nov 2015 exe the mods are made for)
+12:41:40.260 hooks: couldn't read the game exe from the game folder, so hooks can't check whether game code was already changed outside the platform
+12:41:40.260 hooks: game code is ready (Extra Options has applied its patches)
+12:41:40.276 [Database guards] off: the game reads its own database (no car pack or mod changes it)
+12:41:40.351 [FH2 Mouse & Keyboard] hooked pointer game+0x2ECFBF8 (UserInterface::Update)
+12:41:40.351 [FH2 Mouse & Keyboard] enabled 1 hook
+12:41:40.422 [FH2 Mouse & Keyboard] hooked function game+0x1072510 (input WasPressed)
+12:41:40.500 [FH2 Mouse & Keyboard] enabled 1 hook
+12:41:40.501 [FH2 Mouse & Keyboard] hooked function game+0x106F040 (input GetAnalog)
+12:41:40.538 [FH2 Mouse & Keyboard] enabled 1 hook
+12:41:40.539 [FH2 Mouse & Keyboard] hooked function game+0x106E3E0 (input GetDigital)
+12:41:40.609 [FH2 Mouse & Keyboard] enabled 1 hook
+12:41:40.611 [FH2 Mouse & Keyboard] hooked function game+0x106D640 (input Consume)
+12:41:40.666 [FH2 Mouse & Keyboard] enabled 1 hook
+12:41:40.667 [FH2 Mouse & Keyboard] hooked patch game+0xE7ECC4 (sign in without a pad)
+12:41:40.701 [FH2 Mouse & Keyboard] enabled 1 hook (patch game+0xE7ECC4 (sign in without a pad))
+12:41:40.703 [FH2 Mouse & Keyboard] hooked function game+0xB620C0 (show controller pairing)
+12:41:40.739 [FH2 Mouse & Keyboard] enabled 1 hook
+12:41:40.740 [FH2 Mouse & Keyboard] hooked function game+0x124A9F0 (profile's input)
+12:41:40.778 [FH2 Mouse & Keyboard] enabled 1 hook
+12:41:40.779 [FH2 Mouse & Keyboard] hooked call game+0x9648FA (HUD: pause while the pad is gone)
+12:41:40.779 [FH2 Mouse & Keyboard] enabled 1 hook
+12:41:40.780 [FH2 Mouse & Keyboard] hooked pointer game+0x2ECFC68 (UserInterface::SetInput)
+12:41:40.780 [FH2 Mouse & Keyboard] enabled 1 hook
+12:41:40.780 [FH2 Mouse & Keyboard] hooked function game+0x1075490 (input update)
+12:41:40.863 [FH2 Mouse & Keyboard] enabled 1 hook
+12:41:40.864 [FH2 Mouse & Keyboard] hooked function game+0xAA02E0 (garage camera)
+12:41:40.911 [FH2 Mouse & Keyboard] enabled 1 hook
+12:41:40.912 [FH2 Mouse & Keyboard] hooked function game+0x103F660 (photo mode camera input)
+12:41:40.976 [FH2 Mouse & Keyboard] enabled 1 hook
+12:41:40.991 [FH2 Mouse & Keyboard] hooked function game+0x2DC300 (LoadLayout (the custom controller layout))
+12:41:41.078 [FH2 Mouse & Keyboard] hooked instruction game+0x2DC495 (LoadLayout: a column's text (the custom controller layout))
+12:41:41.116 [FH2 Mouse & Keyboard] enabled 1 hook (function game+0x2DC300 (LoadLayout (the custom controller layout)))
+12:41:41.152 [FH2 Mouse & Keyboard] enabled 1 hook (instruction game+0x2DC495 (LoadLayout: a column's text (the custom controller layout)))
+12:41:41.152 [FH2 Mouse & Keyboard] custom controller layout ready (off)
+12:41:41.181 [FH2 Mouse & Keyboard] hooked function game+0xDC8A60 (Settings tile: wire the tiles)
+12:41:41.182 [FH2 Mouse & Keyboard] hooked function game+0xB3A3E0 (Settings tile: HUD page scene record)
+12:41:41.183 [FH2 Mouse & Keyboard] hooked function game+0xAABEC0 (Settings tile: page XAML)
+12:41:41.219 [FH2 Mouse & Keyboard] enabled 1 hook (function game+0xDC8A60 (Settings tile: wire the tiles))
+12:41:41.256 [FH2 Mouse & Keyboard] enabled 1 hook (function game+0xB3A3E0 (Settings tile: HUD page scene record))
+12:41:41.297 [FH2 Mouse & Keyboard] enabled 1 hook (function game+0xAABEC0 (Settings tile: page XAML))
+12:41:41.298 [FH2 Mouse & Keyboard] ready (hover selects: on, hides after 3 s)
+12:41:41.549 [FH2 Mouse & Keyboard] watching the game window (1920x1080)
+12:42:09.213 Language: the game's text is in English (en), as expected; mods' text is in it too
+12:42:30.815 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+12:42:46.493 [FH2 Mouse & Keyboard] the menus run at 57 frames a second
+12:43:54.943 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+12:43:55.462 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+13:38:00.995 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+13:38:02.810 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+13:40:35.259 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+13:42:39.774 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+13:45:50.553 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+13:46:14.883 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+13:47:08.571 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+13:47:23.610 [FH2 Mouse & Keyboard] Settings > Controls: the controller's rows added
+13:48:28.530 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+13:49:25.187 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+13:53:57.960 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+13:56:56.055 [FH2 Mouse & Keyboard] Pause > Settings: Keyboard & Mouse tile added
+13:57:29.568 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+14:03:00.994 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+14:10:52.154 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+14:15:44.539 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+14:15:45.672 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+14:19:12.585 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+14:25:27.732 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+14:31:04.320 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+14:32:37.421 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+14:34:25.526 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+14:34:30.763 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+14:35:00.472 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+14:57:02.657 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+14:57:03.445 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+15:03:34.562 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+15:05:23.258 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+15:05:23.267 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+15:05:28.415 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+15:05:28.690 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+15:09:07.731 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+15:09:07.739 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+15:09:12.794 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+15:09:13.061 [FH2 Mouse & Keyboard] controller layout: the game's layout 1

@@ -1,0 +1,8 @@
+<DynamicRenderSettings>
+  <AnimationRewind value="0"/>
+  <MaxHiDefShadows value="0"/>
+  <CollidablesInMirror value="0"/>
+  <HalfRateMirror value="0"/>
+  <CarFocusLODMinMax min="0" max="5"/>
+  <EnvMapFrequencyScale value="0.1"/>
+</DynamicRenderSettings>

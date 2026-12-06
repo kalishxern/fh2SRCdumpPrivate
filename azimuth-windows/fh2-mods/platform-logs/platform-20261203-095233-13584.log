@@ -1,0 +1,503 @@
+09:52:33.666 FH2 Mod Platform 2.9.1 (API 11) in H:\azimuth-windows
+09:52:33.666 loaded as DWrite.dll
+09:52:33.666 session 20261203-095233-13584: started 2026-12-03 09:52:33, process 13584; this log is kept as fh2-mods\platform-logs\platform-20261203-095233-13584.log
+09:52:33.667 game folder H:\Forza Horizon 2\Mount
+09:52:33.667 media overrides: Extra Options is here, so mediaoverride is left to it
+09:52:33.667 media overrides: the platform's files go to mediaoverride for this whole session
+09:52:33.710 car packs: Extra Options is H:\azimuth-windows\WINMM.dll (version 0.6.1, PE time stamp 0xCB51B40C (2078-02-03 15:55 UTC), 1020416 bytes); its status now: "Not initialized"
+09:52:33.720 car packs: FH2MP is in this Azimuth folder but has no session to play online with, so this game is offline and the packs can be read; started from the FH2MP launcher, they aren't
+09:52:33.727 car packs: Extra Options' media overrides are on (EnableMediaOverrides in FH2_ExtraOptions.ini), and it has 1 mod(s) of its own with a media folder, turned on
+09:52:33.727 car packs: Extra Options is loaded and fh2-cars has no pack, so there's nothing to read with it
+09:52:33.736 Language: mods' text starts in English (en), the game's language last time, and follows the game's own once it has picked it
+09:52:33.860 loaded FH2MP.dll 1.5.2
+09:52:34.113 loaded FH2Mouse.dll
+09:52:34.397 [FH2MP] 1.5.2 registered
+09:52:34.681 [FH2MP] zipguard: took _library\textures.zip out of H:\Forza Horizon 2\Mount\media\zipmanifest.xml: no such zip is in the game's folders, and the game would stop at game+0xfd1927 opening it (the file before: zipmanifest.xml.fh2mp-20261203-095234.bak)
+09:52:34.750 [FH2MP] hooked function azimuth.exe+0x42150 (identity)
+09:52:34.793 [FH2MP] enabled 1 hook (function azimuth.exe+0x42150 (identity))
+09:52:34.837 [FH2MP] up to date (latest release v1.5.2)
+09:52:34.838 [FH2MP] hooked function azimuth.exe+0x4DA770 (identity)
+09:52:34.879 [FH2MP] enabled 1 hook (function azimuth.exe+0x4DA770 (identity))
+09:52:34.920 [FH2MP] hooked patch azimuth.exe+0x42185 (identity)
+09:52:34.953 [FH2MP] enabled 1 hook (patch azimuth.exe+0x42185 (identity))
+09:52:34.994 [FH2MP] hooked patch azimuth.exe+0x4DA865 (identity)
+09:52:35.035 [FH2MP] enabled 1 hook (patch azimuth.exe+0x4DA865 (identity))
+09:52:35.035 [FH2MP] published FH2MP.Online v2
+09:52:35.081 [FH2MP] hooked function azimuth.exe+0x17FD80 (hook)
+09:52:35.119 [FH2MP] enabled 1 hook (function azimuth.exe+0x17FD80 (hook))
+09:52:35.156 [FH2MP] replaced media\stateflow\global.xml (99868 bytes)
+09:52:35.238 [FH2MP] replaced media\UI\Controls\NotificationPopupControl.xaml (22599 bytes)
+09:52:35.251 [FH2MP] replaced media\UI\Scenes\Anthem\AR_OpponentLabel.xaml (41236 bytes)
+09:52:35.252 [FH2 Mouse & Keyboard] 1.5.1 registered
+09:52:35.253 [FH2 Mouse & Keyboard] translation: German (de), 112 strings
+09:52:35.253 [FH2 Mouse & Keyboard] translation: Spanish (Spain) (es-ES), 112 strings
+09:52:35.253 [FH2 Mouse & Keyboard] translation: Spanish (Mexico) (es-MX), 112 strings
+09:52:35.253 [FH2 Mouse & Keyboard] translation: French (fr), 112 strings
+09:52:35.253 [FH2 Mouse & Keyboard] translation: Italian (it), 112 strings
+09:52:35.254 [FH2 Mouse & Keyboard] translation: Japanese (ja), 112 strings
+09:52:35.254 [FH2 Mouse & Keyboard] translation: Korean (ko), 112 strings
+09:52:35.254 [FH2 Mouse & Keyboard] translation: Dutch (nl), 112 strings
+09:52:35.254 [FH2 Mouse & Keyboard] translation: Polish (pl), 112 strings
+09:52:35.254 [FH2 Mouse & Keyboard] translation: Brazilian Portuguese (pt-BR), 112 strings
+09:52:35.255 [FH2 Mouse & Keyboard] translation: Russian (ru), 112 strings
+09:52:35.255 [FH2 Mouse & Keyboard] translation: Traditional Chinese (zh-Hant), 112 strings
+09:52:35.270 [FH2 Mouse & Keyboard] MODS row: Keyboard controls
+09:52:35.270 [FH2 Mouse & Keyboard] MODS row: Keyboard icons
+09:52:35.270 [FH2 Mouse & Keyboard] MODS row: Mouse hover selects
+09:52:35.270 [FH2 Mouse & Keyboard] MODS row: Mouse free look
+09:52:35.270 [FH2 Mouse & Keyboard] MODS row: Mouse free look sensitivity
+09:52:35.270 [FH2 Mouse & Keyboard] MODS row: Keyboard preset
+09:52:35.270 [FH2 Mouse & Keyboard] MODS row: Gas
+09:52:35.270 [FH2 Mouse & Keyboard] MODS row: Brake / reverse
+09:52:35.270 [FH2 Mouse & Keyboard] MODS row: Steer left
+09:52:35.270 [FH2 Mouse & Keyboard] MODS row: Steer right
+09:52:35.270 [FH2 Mouse & Keyboard] MODS row: Handbrake
+09:52:35.270 [FH2 Mouse & Keyboard] MODS row: Shift up
+09:52:35.270 [FH2 Mouse & Keyboard] MODS row: Shift down
+09:52:35.270 [FH2 Mouse & Keyboard] MODS row: Clutch
+09:52:35.270 [FH2 Mouse & Keyboard] MODS row: Change camera
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Look back
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Look left
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Look right
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Rewind
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Map
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Photo mode
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Previous station
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Next station
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Telemetry
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Enter garage (prompts)
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Left indicator
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Right indicator
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Hazard lights
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Headlights
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Pause
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Menu: select
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Menu: back
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Menu: up
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Menu: down
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Menu: left
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Menu: right
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Menu: previous tab
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Menu: next tab
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Menu: X button
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Menu: Y button
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Menu: View button
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Menu: left trigger
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Menu: right trigger
+09:52:35.271 [FH2 Mouse & Keyboard] MODS row: Menu: left stick click
+09:52:35.272 [FH2 Mouse & Keyboard] MODS row: Menu: right stick click
+09:52:35.278 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_09.swatchbin (4179 bytes)
+09:52:35.287 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_09_Large.swatchbin (65619 bytes)
+09:52:35.298 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_0D.swatchbin (7251 bytes)
+09:52:35.308 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_0D_Large.swatchbin (114771 bytes)
+09:52:35.318 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_0D_Sq.swatchbin (4179 bytes)
+09:52:35.329 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_0D_Sq_Large.swatchbin (65619 bytes)
+09:52:35.342 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_1B.swatchbin (4179 bytes)
+09:52:35.351 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_1B_Large.swatchbin (65619 bytes)
+09:52:35.415 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_20.swatchbin (7251 bytes)
+09:52:35.424 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_20_Large.swatchbin (114771 bytes)
+09:52:35.436 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_20_Sq.swatchbin (4179 bytes)
+09:52:35.445 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_20_Sq_Large.swatchbin (65619 bytes)
+09:52:35.455 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_21.swatchbin (4179 bytes)
+09:52:35.464 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_21_Large.swatchbin (65619 bytes)
+09:52:35.473 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_22.swatchbin (4179 bytes)
+09:52:35.484 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_22_Large.swatchbin (65619 bytes)
+09:52:35.501 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_25.swatchbin (4179 bytes)
+09:52:35.511 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_25_Large.swatchbin (65619 bytes)
+09:52:35.522 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_26.swatchbin (4179 bytes)
+09:52:35.533 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_26_Large.swatchbin (65619 bytes)
+09:52:35.545 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_27.swatchbin (4179 bytes)
+09:52:35.557 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_27_Large.swatchbin (65619 bytes)
+09:52:35.571 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_28.swatchbin (4179 bytes)
+09:52:35.581 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_28_Large.swatchbin (65619 bytes)
+09:52:35.592 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_41.swatchbin (4179 bytes)
+09:52:35.593 [FH2 Mouse & Keyboard] update available: 1.6.0 (github.com/qiangqiang101/FH2-MouseKeyboard/releases)
+09:52:35.603 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_41_Large.swatchbin (65619 bytes)
+09:52:35.614 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_43.swatchbin (4179 bytes)
+09:52:35.623 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_43_Large.swatchbin (65619 bytes)
+09:52:35.634 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_44.swatchbin (4179 bytes)
+09:52:35.644 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_44_Large.swatchbin (65619 bytes)
+09:52:35.658 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_45.swatchbin (4179 bytes)
+09:52:35.669 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_45_Large.swatchbin (65619 bytes)
+09:52:35.680 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_46.swatchbin (4179 bytes)
+09:52:35.697 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_46_Large.swatchbin (65619 bytes)
+09:52:35.707 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_47.swatchbin (4179 bytes)
+09:52:35.720 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_47_Large.swatchbin (65619 bytes)
+09:52:35.730 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_48.swatchbin (4179 bytes)
+09:52:35.748 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_48_Large.swatchbin (65619 bytes)
+09:52:35.761 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_49.swatchbin (4179 bytes)
+09:52:35.772 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_49_Large.swatchbin (65619 bytes)
+09:52:35.783 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_4A.swatchbin (4179 bytes)
+09:52:35.795 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_4A_Large.swatchbin (65619 bytes)
+09:52:35.805 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_4B.swatchbin (4179 bytes)
+09:52:35.815 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_4B_Large.swatchbin (65619 bytes)
+09:52:35.825 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_4C.swatchbin (4179 bytes)
+09:52:35.843 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_4C_Large.swatchbin (65619 bytes)
+09:52:35.858 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_4D.swatchbin (4179 bytes)
+09:52:35.871 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_4D_Large.swatchbin (65619 bytes)
+09:52:35.887 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_50.swatchbin (4179 bytes)
+09:52:35.896 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_50_Large.swatchbin (65619 bytes)
+09:52:35.905 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_51.swatchbin (4179 bytes)
+09:52:35.915 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_51_Large.swatchbin (65619 bytes)
+09:52:35.928 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_52.swatchbin (4179 bytes)
+09:52:35.937 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_52_Large.swatchbin (65619 bytes)
+09:52:35.948 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_53.swatchbin (4179 bytes)
+09:52:35.957 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_53_Large.swatchbin (65619 bytes)
+09:52:35.970 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_54.swatchbin (4179 bytes)
+09:52:35.980 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_54_Large.swatchbin (65619 bytes)
+09:52:35.991 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_56.swatchbin (4179 bytes)
+09:52:36.005 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_56_Large.swatchbin (65619 bytes)
+09:52:36.014 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_57.swatchbin (4179 bytes)
+09:52:36.023 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_57_Large.swatchbin (65619 bytes)
+09:52:36.048 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_58.swatchbin (4179 bytes)
+09:52:36.060 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_58_Large.swatchbin (65619 bytes)
+09:52:36.077 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_59.swatchbin (4179 bytes)
+09:52:36.087 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_59_Large.swatchbin (65619 bytes)
+09:52:36.098 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_5A.swatchbin (4179 bytes)
+09:52:36.112 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_5A_Large.swatchbin (65619 bytes)
+09:52:36.122 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A0.swatchbin (7251 bytes)
+09:52:36.135 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A0_Large.swatchbin (114771 bytes)
+09:52:36.148 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A0_Sq.swatchbin (4179 bytes)
+09:52:36.165 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A0_Sq_Large.swatchbin (65619 bytes)
+09:52:36.173 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A1.swatchbin (7251 bytes)
+09:52:36.185 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A1_Large.swatchbin (114771 bytes)
+09:52:36.202 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A1_Sq.swatchbin (4179 bytes)
+09:52:36.212 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A1_Sq_Large.swatchbin (65619 bytes)
+09:52:36.221 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A2.swatchbin (4179 bytes)
+09:52:36.230 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A2_Large.swatchbin (65619 bytes)
+09:52:36.244 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A3.swatchbin (4179 bytes)
+09:52:36.257 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A3_Large.swatchbin (65619 bytes)
+09:52:36.269 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A4.swatchbin (4179 bytes)
+09:52:36.278 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A4_Large.swatchbin (65619 bytes)
+09:52:36.290 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A5.swatchbin (4179 bytes)
+09:52:36.301 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_A5_Large.swatchbin (65619 bytes)
+09:52:36.310 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_BC.swatchbin (4179 bytes)
+09:52:36.319 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_BC_Large.swatchbin (65619 bytes)
+09:52:36.329 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_BE.swatchbin (4179 bytes)
+09:52:36.340 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_BE_Large.swatchbin (65619 bytes)
+09:52:36.350 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_DB.swatchbin (4179 bytes)
+09:52:36.360 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_DB_Large.swatchbin (65619 bytes)
+09:52:36.373 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_DD.swatchbin (4179 bytes)
+09:52:36.382 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_DD_Large.swatchbin (65619 bytes)
+09:52:36.392 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_UpDown.swatchbin (4179 bytes)
+09:52:36.406 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_UpDown_Large.swatchbin (65619 bytes)
+09:52:36.417 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_LeftRight.swatchbin (4179 bytes)
+09:52:36.432 [FH2 Mouse & Keyboard] replaced media\UI\textures\data_bound\FH2MouseKeys\Key_LeftRight_Large.swatchbin (65619 bytes)
+09:52:36.433 [FH2 Mouse & Keyboard] key icons: 44 pictures, 0 of them from FH2Mouse\KeyIcons
+09:52:36.520 wrote Main.str for 18 languages (0 key edits, 0 text replacements, title notices)
+09:52:36.521 [Platform] command: ui (ui [recent]: what pop-ups are on screen and waiting, and why; Recent pop-ups)
+09:52:36.521 [Pop-ups] pop-ups and tips are off this session: no mod declared pop-ups or tips in fh2mod_init, so the game's notification code is left alone
+09:52:36.579 wrote Main.str for 18 languages (0 key edits, 0 text replacements, title notices)
+09:52:36.585 [Platform] page: Recent pop-ups
+09:52:36.608 [MODS] replaced media\UI\Scenes\Anthem\A_PauseMenu.xaml (174106 bytes)
+09:52:36.618 [MODS] replaced media\stateflow\pause.xml (55839 bytes)
+09:52:36.643 [MODS] replaced media\UI\Scenes\Anthem\A_ModPage_01.xaml (792606 bytes)
+09:52:36.654 [MODS] replaced media\UI\Scenes\Anthem\A_ModPage_02.xaml (13971 bytes)
+09:52:36.707 [MODS] replaced media\UI\Scenes\Anthem\A_ModPage_04.xaml (15850 bytes)
+09:52:36.719 [MODS] replaced media\UI\Scenes\Anthem\A_ModPage_06.xaml (16626 bytes)
+09:52:36.744 [MODS] replaced media\UI\Scenes\Anthem\A_ModOptions.xaml (720760 bytes)
+09:52:36.761 [MODS] replaced media\UI\Scenes\Anthem\A_PauseOptions.xaml (21222 bytes)
+09:52:36.761 [MODS] title screen: where mod settings are, until YOUR MODS is opened
+09:52:36.781 [MODS] replaced media\UI\Scenes\Anthem\A_Hud.xaml (14062 bytes)
+09:52:36.788 [MODS] 45 row(s) from mods, 2 mod(s) on the MODS tab
+09:52:36.788 2 mod(s) loaded
+09:54:20.435 game: Azimuth started Forza Horizon 2 (the 24 Nov 2015 exe the mods are made for)
+09:54:21.944 hooks: checking game code against H:\Forza Horizon 2\Mount\forza_durango_release_final.exe
+09:54:21.944 hooks: game code is ready (Extra Options has applied its patches)
+09:54:21.989 [Database guards] off: the game reads its own database (no car pack or mod changes it)
+09:54:21.991 [FH2 Mouse & Keyboard] hooked pointer game+0x2ECFBF8 (UserInterface::Update)
+09:54:21.991 [FH2 Mouse & Keyboard] enabled 1 hook
+09:54:21.991 [FH2MP] hooked function game+0x17AB160 (probe)
+09:54:22.026 [FH2MP] enabled 1 hook (function game+0x17AB160 (probe))
+09:54:22.027 [FH2 Mouse & Keyboard] hooked function game+0x1072510 (input WasPressed)
+09:54:22.067 [FH2 Mouse & Keyboard] enabled 1 hook
+09:54:22.067 [FH2MP] hooked patch game+0x3B94F3 (traffic)
+09:54:22.106 [FH2MP] enabled 1 hook (patch game+0x3B94F3 (traffic))
+09:54:22.107 [FH2 Mouse & Keyboard] hooked function game+0x106F040 (input GetAnalog)
+09:54:22.137 [FH2 Mouse & Keyboard] enabled 1 hook
+09:54:22.137 [FH2MP] hooked patch game+0x728C10 (traffic)
+09:54:22.169 [FH2MP] enabled 1 hook (patch game+0x728C10 (traffic))
+09:54:22.170 [FH2 Mouse & Keyboard] hooked function game+0x106E3E0 (input GetDigital)
+09:54:22.199 [FH2 Mouse & Keyboard] enabled 1 hook
+09:54:22.200 [FH2MP] hooked function game+0xEF88B0 (sts)
+09:54:22.232 [FH2MP] enabled 1 hook (function game+0xEF88B0 (sts))
+09:54:22.233 [MODS] hooked function game+0x157FF60 (AVUI::Type::FindProperty)
+09:54:22.235 [MODS] hooked function game+0xDC8A60 (PauseOptionsMenu: wire the tiles)
+09:54:22.236 [FH2MP] hooked patch game+0x80F6D3 (mmallow)
+09:54:22.271 [FH2MP] enabled 1 hook (patch game+0x80F6D3 (mmallow))
+09:54:22.273 [MODS] hooked function game+0xB3A3E0 (HUD options scene record)
+09:54:22.307 [MODS] enabled 3 hooks
+09:54:22.307 [MODS] ready
+09:54:22.307 [FH2MP] hooked patch game+0x17941DB (qosok)
+09:54:22.307 [FH2 Mouse & Keyboard] hooked function game+0x106D640 (input Consume)
+09:54:22.344 [FH2 Mouse & Keyboard] enabled 1 hook
+09:54:22.344 [FH2 Mouse & Keyboard] hooked patch game+0xE7ECC4 (sign in without a pad)
+09:54:22.399 [FH2 Mouse & Keyboard] enabled 1 hook (patch game+0xE7ECC4 (sign in without a pad))
+09:54:22.400 [FH2MP] hooked patch game+0x1794216 (qosok)
+09:54:22.443 [FH2MP] enabled 1 hook (patch game+0x17941DB (qosok))
+09:54:22.444 [MODS] hooked function game+0xDBD720 (Marketplace: Car Packs tile)
+09:54:22.444 [FH2 Mouse & Keyboard] hooked function game+0xB620C0 (show controller pairing)
+09:54:22.478 [FH2 Mouse & Keyboard] enabled 1 hook
+09:54:22.479 [MODS] hooked function game+0xDBDD00 (Marketplace: Expansion Packs tile)
+09:54:22.514 [FH2MP] enabled 1 hook (patch game+0x1794216 (qosok))
+09:54:22.515 [FH2 Mouse & Keyboard] hooked function game+0x124A9F0 (profile's input)
+09:54:22.588 [FH2 Mouse & Keyboard] enabled 1 hook
+09:54:22.588 [FH2MP] hooked patch game+0x1794907 (qosok)
+09:54:22.589 [MODS] hooked function game+0xDBDD60 (Marketplace: Extras tile)
+09:54:22.589 [FH2MP] hooked patch game+0x179493F (qosok)
+09:54:22.638 [FH2MP] enabled 1 hook (patch game+0x1794907 (qosok))
+09:54:22.688 [FH2MP] enabled 1 hook (patch game+0x179493F (qosok))
+09:54:22.688 [FH2 Mouse & Keyboard] hooked call game+0x9648FA (HUD: pause while the pad is gone)
+09:54:22.688 [FH2 Mouse & Keyboard] enabled 1 hook
+09:54:22.689 [FH2MP] hooked function game+0x17A0FF0 (secureip)
+09:54:22.769 [FH2MP] enabled 1 hook (function game+0x17A0FF0 (secureip))
+09:54:22.769 [FH2 Mouse & Keyboard] hooked pointer game+0x2ECFC68 (UserInterface::SetInput)
+09:54:22.769 [FH2 Mouse & Keyboard] enabled 1 hook
+09:54:22.770 [FH2MP] hooked call game+0x5B0B9D (speedpb)
+09:54:22.820 [FH2MP] enabled 1 hook (call game+0x5B0B9D (speedpb))
+09:54:22.821 [FH2 Mouse & Keyboard] hooked function game+0x1075490 (input update)
+09:54:22.870 [FH2 Mouse & Keyboard] enabled 1 hook
+09:54:22.872 [FH2MP] hooked function game+0x5B0B70 (speedpb)
+09:54:22.907 [FH2MP] enabled 1 hook (function game+0x5B0B70 (speedpb))
+09:54:22.908 [FH2 Mouse & Keyboard] hooked function game+0xAA02E0 (garage camera)
+09:54:22.943 [FH2 Mouse & Keyboard] enabled 1 hook
+09:54:22.945 [FH2MP] hooked function game+0x6C2CA0 (speedpb)
+09:54:22.978 [FH2MP] enabled 1 hook (function game+0x6C2CA0 (speedpb))
+09:54:22.979 [FH2 Mouse & Keyboard] hooked function game+0x103F660 (photo mode camera input)
+09:54:23.016 [FH2 Mouse & Keyboard] enabled 1 hook
+09:54:23.019 [FH2MP] hooked function game+0x6B76B0 (speedpb)
+09:54:23.251 [FH2MP] enabled 1 hook (function game+0x6B76B0 (speedpb))
+09:54:23.253 [FH2 Mouse & Keyboard] hooked function game+0x2DC300 (LoadLayout (the custom controller layout))
+09:54:23.254 [MODS] hooked function game+0xDBFE40 (Marketplace: VIP tile)
+09:54:23.254 [FH2MP] hooked function game+0x10140D0 (honk)
+09:54:23.396 [FH2 Mouse & Keyboard] hooked instruction game+0x2DC495 (LoadLayout: a column's text (the custom controller layout))
+09:54:23.438 [FH2 Mouse & Keyboard] enabled 1 hook (function game+0x2DC300 (LoadLayout (the custom controller layout)))
+09:54:23.439 [MODS] hooked pointer game+0x2DF06C0 (HUD options page: loaded)
+09:54:23.471 [FH2MP] enabled 1 hook (function game+0x10140D0 (honk))
+09:54:23.502 [FH2 Mouse & Keyboard] enabled 1 hook (instruction game+0x2DC495 (LoadLayout: a column's text (the custom controller layout)))
+09:54:23.502 [FH2 Mouse & Keyboard] custom controller layout ready (off)
+09:54:23.502 [MODS] hooked pointer game+0x2DF07B0 (HUD options page: buttons)
+09:54:23.504 [FH2MP] hooked function game+0x8E0990 (carsel)
+09:54:23.535 [FH2MP] enabled 1 hook (function game+0x8E0990 (carsel))
+09:54:23.536 [MODS] hooked function game+0xDC6E30 (PauseMenu: wire the tiles)
+09:54:23.592 [MODS] enabled 1 hook (function game+0xDBD720 (Marketplace: Car Packs tile))
+09:54:23.634 [MODS] enabled 1 hook (function game+0xDBDD00 (Marketplace: Expansion Packs tile))
+09:54:23.636 [FH2MP] hooked function game+0x8E0B90 (carsel)
+09:54:23.673 [FH2MP] enabled 1 hook (function game+0x8E0B90 (carsel))
+09:54:23.706 [MODS] enabled 1 hook (function game+0xDBDD60 (Marketplace: Extras tile))
+09:54:23.756 [MODS] enabled 1 hook (function game+0xDBFE40 (Marketplace: VIP tile))
+09:54:23.757 [MODS] enabled 1 hook (pointer game+0x2DF06C0 (HUD options page: loaded))
+09:54:23.757 [MODS] enabled 1 hook (pointer game+0x2DF07B0 (HUD options page: buttons))
+09:54:23.770 [FH2 Mouse & Keyboard] the game's controller layouts: 13
+09:54:23.793 [MODS] enabled 1 hook (function game+0xDC6E30 (PauseMenu: wire the tiles))
+09:54:23.794 [FH2MP] hooked function game+0x5E68C0 (carsel)
+09:54:23.827 [FH2MP] enabled 1 hook (function game+0x5E68C0 (carsel))
+09:54:23.827 [FH2 Mouse & Keyboard] hooked function game+0xD160F0 (Controls page: set Layout (the controller rows follow it))
+09:54:23.857 [FH2 Mouse & Keyboard] enabled 1 hook (function game+0xD160F0 (Controls page: set Layout (the controller rows follow it)))
+09:54:23.858 [FH2MP] hooked call game+0x921457 (carsel)
+09:54:23.858 [FH2MP] enabled 1 hook (call game+0x921457 (carsel))
+09:54:23.859 [FH2 Mouse & Keyboard] hooked call game+0xB61FFE (key icons: FindResource)
+09:54:23.859 [MODS] hooked call game+0xDC6F29 (PauseMenu: navigation grid rows)
+09:54:23.860 [FH2MP] hooked function game+0x8D16E0 (carsel)
+09:54:23.891 [FH2MP] enabled 1 hook (function game+0x8D16E0 (carsel))
+09:54:23.892 [MODS] hooked function game+0x1400030 (Navigation grid: empty cells)
+09:54:23.924 [MODS] enabled 1 hook (function game+0x1400030 (Navigation grid: empty cells))
+09:54:23.924 [MODS] enabled 1 hook (call game+0xDC6F29 (PauseMenu: navigation grid rows))
+09:54:23.924 [MODS] Exit Game tile ready: the Home tab's Settings tile is half its height, with Exit Game under it
+09:54:23.925 [FH2MP] hooked function game+0x970410 (carsel)
+09:54:23.955 [FH2MP] enabled 1 hook (function game+0x970410 (carsel))
+09:54:23.956 [MODS] hooked pointer game+0x2DEFE50 (freeroam HUD: shown)
+09:54:23.956 [MODS] enabled 1 hook (pointer game+0x2DEFE50 (freeroam HUD: shown))
+09:54:23.956 [MODS] MODS tab ready
+09:54:23.957 [FH2MP] hooked function game+0xFA78A0 (mods)
+09:54:23.987 [FH2MP] enabled 1 hook (function game+0xFA78A0 (mods))
+09:54:23.988 [FH2 Mouse & Keyboard] hooked call game+0xB62055 (key icons: FindResource)
+09:54:23.988 [FH2MP] hooked function game+0x176D570 (netstrings)
+09:54:24.023 [FH2MP] enabled 1 hook (function game+0x176D570 (netstrings))
+09:54:24.023 [FH2 Mouse & Keyboard] hooked call game+0xB6B054 (key icons: FindResource (activate))
+09:54:24.055 [FH2 Mouse & Keyboard] enabled 3 hooks
+09:54:24.055 [FH2MP] hooked function game+0x17F7440 (netstrings)
+09:54:24.086 [FH2MP] enabled 1 hook (function game+0x17F7440 (netstrings))
+09:54:24.086 [FH2 Mouse & Keyboard] hooked function game+0xDC8A60 (Settings tile: wire the tiles) (shared with MODS, FH2 Mouse & Keyboard)
+09:54:24.087 [FH2MP] hooked function game+0x181F630 (netstrings)
+09:54:24.127 [FH2MP] enabled 1 hook (function game+0x181F630 (netstrings))
+09:54:24.128 [FH2 Mouse & Keyboard] hooked function game+0xB3A3E0 (Settings tile: HUD page scene record) (shared with MODS, FH2 Mouse & Keyboard)
+09:54:24.128 [FH2MP] hooked function game+0x1761C40 (netwatch)
+09:54:24.166 [FH2MP] enabled 1 hook (function game+0x1761C40 (netwatch))
+09:54:24.167 [FH2 Mouse & Keyboard] hooked function game+0xAABEC0 (Settings tile: page XAML)
+09:54:24.167 [FH2 Mouse & Keyboard] enabled 1 hook (function game+0xDC8A60 (Settings tile: wire the tiles))
+09:54:24.167 [FH2 Mouse & Keyboard] enabled 1 hook (function game+0xB3A3E0 (Settings tile: HUD page scene record))
+09:54:24.229 [FH2 Mouse & Keyboard] enabled 1 hook (function game+0xAABEC0 (Settings tile: page XAML))
+09:54:24.229 [FH2 Mouse & Keyboard] ready (hover selects: on, hides after 3 s)
+09:54:24.229 [FH2MP] hooked function game+0x1761D60 (netwatch)
+09:54:24.262 [FH2MP] enabled 1 hook (function game+0x1761D60 (netwatch))
+09:54:24.262 [FH2MP] hooked function game+0x1824040 (grid)
+09:54:24.298 [FH2MP] enabled 1 hook (function game+0x1824040 (grid))
+09:54:24.298 [FH2MP] hooked function game+0x18241E0 (grid)
+09:54:24.332 [FH2MP] enabled 1 hook (function game+0x18241E0 (grid))
+09:54:24.332 [FH2MP] hooked function game+0x17DEDA0 (grid)
+09:54:24.368 [FH2MP] enabled 1 hook (function game+0x17DEDA0 (grid))
+09:54:24.370 [FH2MP] hooked function game+0x8FDCD0 (grid)
+09:54:24.410 [FH2MP] enabled 1 hook (function game+0x8FDCD0 (grid))
+09:54:24.412 [FH2MP] hooked function game+0x8FC390 (grid)
+09:54:24.476 [FH2MP] enabled 1 hook (function game+0x8FC390 (grid))
+09:54:24.479 [FH2MP] hooked function game+0x87C4A0 (grid)
+09:54:24.481 [FH2 Mouse & Keyboard] watching the game window (1920x1080)
+09:54:24.612 [FH2MP] enabled 1 hook (function game+0x87C4A0 (grid))
+09:54:24.615 [FH2MP] hooked function game+0x88CC00 (grid)
+09:54:24.649 [FH2MP] enabled 1 hook (function game+0x88CC00 (grid))
+09:54:24.654 [FH2MP] hooked function game+0x8EA730 (grid)
+09:54:24.691 [FH2MP] enabled 1 hook (function game+0x8EA730 (grid))
+09:54:24.692 [FH2MP] hooked call game+0x78BE88 (partyhud)
+09:54:24.692 [FH2MP] enabled 1 hook (call game+0x78BE88 (partyhud))
+09:54:24.693 [FH2MP] hooked call game+0x78BEB0 (partyhud)
+09:54:24.693 [FH2MP] enabled 1 hook (call game+0x78BEB0 (partyhud))
+09:54:24.694 [FH2MP] hooked function game+0x78BBD0 (partyhud)
+09:54:24.724 [FH2MP] enabled 1 hook (function game+0x78BBD0 (partyhud))
+09:54:24.725 [FH2MP] hooked call game+0x819767 (racetoast)
+09:54:24.725 [FH2MP] enabled 1 hook (call game+0x819767 (racetoast))
+09:54:24.726 [FH2MP] hooked call game+0x783E7E (hookguard)
+09:54:24.756 [FH2MP] enabled 1 hook (call game+0x783E7E (hookguard))
+09:54:24.758 [FH2MP] hooked function game+0x9C88E0 (logguard)
+09:54:24.794 [FH2MP] enabled 1 hook (function game+0x9C88E0 (logguard))
+09:54:24.877 [FH2MP] hooked instruction game+0x9224DD (predguard)
+09:54:24.914 [FH2MP] enabled 1 hook (instruction game+0x9224DD (predguard))
+09:54:25.028 [FH2MP] hooked instruction game+0xF6D8FF (modelguard)
+09:54:25.065 [FH2MP] enabled 1 hook (instruction game+0xF6D8FF (modelguard))
+09:54:25.071 [FH2MP] hooked instruction game+0x1710EBB (smguard)
+09:54:25.177 [FH2MP] enabled 1 hook (instruction game+0x1710EBB (smguard))
+09:54:25.180 [FH2MP] hooked function game+0xB99BE0 (dtconv)
+09:54:25.237 [FH2MP] enabled 1 hook (function game+0xB99BE0 (dtconv))
+09:54:25.238 [FH2MP] hooked function game+0x1031E40 (camanim)
+09:54:25.269 [FH2MP] enabled 1 hook (function game+0x1031E40 (camanim))
+09:54:25.271 [FH2MP] hooked function game+0x454F20 (complookup)
+09:54:25.301 [FH2MP] enabled 1 hook (function game+0x454F20 (complookup))
+09:54:25.337 [FH2MP] hooked instruction game+0x66A48D (travelxp)
+09:54:25.383 [FH2MP] enabled 1 hook (instruction game+0x66A48D (travelxp))
+09:54:25.384 [FH2MP] hooked function game+0xF8B770 (carroom)
+09:54:25.411 [FH2MP] enabled 1 hook (function game+0xF8B770 (carroom))
+09:54:25.412 [FH2MP] hooked patch game+0xEE6619 (bloblimit)
+09:54:25.456 [FH2MP] enabled 1 hook (patch game+0xEE6619 (bloblimit))
+09:54:25.458 [FH2MP] hooked function game+0x4748F0 (carwait)
+09:54:25.499 [FH2MP] enabled 1 hook (function game+0x4748F0 (carwait))
+09:54:25.501 [FH2MP] hooked function game+0x7CBF10 (carwait)
+09:54:25.582 [FH2MP] enabled 1 hook (function game+0x7CBF10 (carwait))
+09:54:25.584 [FH2MP] hooked function game+0x17B8C50 (invitetype)
+09:54:25.625 [FH2MP] enabled 1 hook (function game+0x17B8C50 (invitetype))
+09:54:25.626 [FH2MP] hooked patch game+0x830B8E (onlinemeet)
+09:54:25.669 [FH2MP] enabled 1 hook (patch game+0x830B8E (onlinemeet))
+09:54:25.669 [FH2MP] hooked patch game+0xC86AA2 (livegate)
+09:54:25.701 [FH2MP] enabled 1 hook (patch game+0xC86AA2 (livegate))
+09:54:25.702 [FH2MP] hooked patch game+0xE687A4 (livegate)
+09:54:25.731 [FH2MP] enabled 1 hook (patch game+0xE687A4 (livegate))
+09:54:25.732 [FH2MP] hooked patch game+0xE0D75D (livegate)
+09:54:25.768 [FH2MP] enabled 1 hook (patch game+0xE0D75D (livegate))
+09:54:25.768 [FH2MP] hooked patch game+0xDDB49B (hometile)
+09:54:25.804 [FH2MP] enabled 1 hook (patch game+0xDDB49B (hometile))
+09:54:25.805 [FH2MP] hooked function game+0x10643B0 (nulltorque)
+09:54:25.840 [FH2MP] enabled 1 hook (function game+0x10643B0 (nulltorque))
+09:54:25.841 [FH2MP] hooked function game+0x105E530 (nulltorquescale)
+09:54:25.876 [FH2MP] enabled 1 hook (function game+0x105E530 (nulltorquescale))
+09:54:25.878 [FH2MP] hooked function game+0xFCFE70 (torqueload)
+09:54:25.912 [FH2MP] enabled 1 hook (function game+0xFCFE70 (torqueload))
+09:54:25.915 [FH2MP] hooked function game+0x2CFA50 (garagerating)
+09:54:25.949 [FH2MP] enabled 1 hook (function game+0x2CFA50 (garagerating))
+09:54:25.950 [FH2MP] hooked function game+0x1056210 (carphysics)
+09:54:25.984 [FH2MP] enabled 1 hook (function game+0x1056210 (carphysics))
+09:54:25.988 [FH2MP] hooked function game+0x2DB240 (pickerpi)
+09:54:26.023 [FH2MP] enabled 1 hook (function game+0x2DB240 (pickerpi))
+09:54:26.024 [FH2MP] hooked function game+0x140C3F0 (eventfix)
+09:54:26.059 [FH2MP] enabled 1 hook (function game+0x140C3F0 (eventfix))
+09:54:26.060 [FH2MP] hooked function game+0xF58A90 (eventfix)
+09:54:26.094 [FH2MP] enabled 1 hook (function game+0xF58A90 (eventfix))
+09:54:26.097 [FH2MP] hooked function game+0x8A4880 (eventfix)
+09:54:26.131 [FH2MP] enabled 1 hook (function game+0x8A4880 (eventfix))
+09:54:26.135 [FH2MP] hooked function game+0x28D9A0 (eventstock)
+09:54:26.169 [FH2MP] enabled 1 hook (function game+0x28D9A0 (eventstock))
+09:54:26.170 [FH2MP] hooked function game+0xF79F10 (autodrive)
+09:54:26.202 [FH2MP] enabled 1 hook (function game+0xF79F10 (autodrive))
+09:54:26.204 [FH2MP] hooked function game+0x8BA180 (eoroutes)
+09:54:26.238 [FH2MP] enabled 1 hook (function game+0x8BA180 (eoroutes))
+09:54:26.240 [FH2MP] hooked function game+0x864680 (eoroutes)
+09:54:26.274 [FH2MP] enabled 1 hook (function game+0x864680 (eoroutes))
+09:54:26.275 [FH2MP] hooked function game+0x8A3A80 (eoroutes)
+09:54:26.308 [FH2MP] enabled 1 hook (function game+0x8A3A80 (eoroutes))
+09:54:26.309 [FH2MP] hooked function game+0xD78E50 (eventopts)
+09:54:26.343 [FH2MP] enabled 1 hook (function game+0xD78E50 (eventopts))
+09:54:26.344 [FH2MP] hooked function game+0xD91C40 (eventopts)
+09:54:26.377 [FH2MP] enabled 1 hook (function game+0xD91C40 (eventopts))
+09:54:26.378 [FH2MP] hooked call game+0x819801 (eventopts)
+09:54:26.378 [FH2MP] enabled 1 hook (call game+0x819801 (eventopts))
+09:54:26.378 [FH2MP] hooked call game+0xDBFDD6 (tunegate)
+09:54:26.378 [FH2MP] enabled 1 hook (call game+0xDBFDD6 (tunegate))
+09:54:26.384 [FH2MP] hooked patch game+0x21F44D (cinematics)
+09:54:26.419 [FH2MP] enabled 1 hook (patch game+0x21F44D (cinematics))
+09:54:26.419 [FH2MP] hooked patch game+0x17B07C0 (samesession)
+09:54:26.450 [FH2MP] enabled 1 hook (patch game+0x17B07C0 (samesession))
+09:54:26.453 [FH2MP] hooked patch game+0x10C8974 (placement)
+09:54:26.484 [FH2MP] enabled 1 hook (patch game+0x10C8974 (placement))
+09:54:26.486 [FH2MP] hooked call game+0x8131A0 (festivalgrid)
+09:54:26.486 [FH2MP] enabled 1 hook (call game+0x8131A0 (festivalgrid))
+09:54:26.486 [FH2MP] hooked patch game+0x666F52 (rivalgate)
+09:54:26.520 [FH2MP] enabled 1 hook (patch game+0x666F52 (rivalgate))
+09:54:26.520 [FH2MP] hooked patch game+0xF58A5E (mpdiff)
+09:54:26.554 [FH2MP] enabled 1 hook (patch game+0xF58A5E (mpdiff))
+09:54:26.554 [FH2MP] hooked patch game+0x183AFF3 (matchpoll)
+09:54:26.586 [FH2MP] enabled 1 hook (patch game+0x183AFF3 (matchpoll))
+09:54:26.586 [FH2MP] hooked patch game+0x183FC40 (matchpoll)
+09:54:26.619 [FH2MP] enabled 1 hook (patch game+0x183FC40 (matchpoll))
+09:54:26.620 [FH2MP] hooked patch game+0x183AFCE (matchpoll)
+09:54:26.647 [FH2MP] enabled 1 hook (patch game+0x183AFCE (matchpoll))
+09:54:26.647 [FH2MP] hooked patch game+0x80C10F (mmtoast)
+09:54:26.676 [FH2MP] enabled 1 hook (patch game+0x80C10F (mmtoast))
+09:54:26.676 [FH2MP] hooked patch game+0x80C285 (mmtoast)
+09:54:26.707 [FH2MP] enabled 1 hook (patch game+0x80C285 (mmtoast))
+09:54:26.707 [FH2MP] hooked patch game+0x17B3362 (mmtimeout)
+09:54:26.742 [FH2MP] enabled 1 hook (patch game+0x17B3362 (mmtimeout))
+09:54:26.743 [FH2MP] hooked patch game+0x17B33B2 (mmtimeout)
+09:54:26.770 [FH2MP] enabled 1 hook (patch game+0x17B33B2 (mmtimeout))
+09:54:26.771 [FH2MP] hooked patch game+0x17B1B59 (mmtimeout)
+09:54:26.805 [FH2MP] enabled 1 hook (patch game+0x17B1B59 (mmtimeout))
+09:54:26.805 [FH2MP] hooked patch game+0x17B1B5E (mmtimeout)
+09:54:26.837 [FH2MP] enabled 1 hook (patch game+0x17B1B5E (mmtimeout))
+09:54:26.837 [FH2MP] hooked function game+0x179B030 (qosresult)
+09:54:26.869 [FH2MP] enabled 1 hook (function game+0x179B030 (qosresult))
+09:54:26.869 [FH2MP] hooked function game+0x183ABD0 (online-setup)
+09:54:26.899 [FH2MP] enabled 1 hook (function game+0x183ABD0 (online-setup))
+09:54:26.901 [FH2MP] hooked function game+0xEEA3B0 (online-setup)
+09:54:26.933 [FH2MP] enabled 1 hook (function game+0xEEA3B0 (online-setup))
+09:54:26.934 [FH2MP] hooked patch game+0x717445 (trafficown)
+09:54:26.965 [FH2MP] enabled 1 hook (patch game+0x717445 (trafficown))
+09:54:26.966 [FH2MP] hooked function game+0x9EBC20 (copypath)
+09:54:26.998 [FH2MP] enabled 1 hook (function game+0x9EBC20 (copypath))
+09:54:26.999 [FH2MP] hooked function game+0x9ECF80 (copypath)
+09:54:27.033 [FH2MP] enabled 1 hook (function game+0x9ECF80 (copypath))
+09:54:27.035 [FH2MP] hooked function game+0x9C6900 (contactfc)
+09:54:27.069 [FH2MP] enabled 1 hook (function game+0x9C6900 (contactfc))
+09:54:27.071 [FH2MP] hooked function game+0x9B9350 (contactfc)
+09:54:27.102 [FH2MP] enabled 1 hook (function game+0x9B9350 (contactfc))
+09:54:27.104 [FH2MP] hooked function game+0x6622C0 (activity)
+09:54:27.138 [FH2MP] enabled 1 hook (function game+0x6622C0 (activity))
+09:54:29.255 Language: the game's text is in English (en), as expected; mods' text is in it too
+09:54:29.458 [FH2MP] hooked call 0x294F0437BAC (xsbody)
+09:54:29.486 [FH2MP] enabled 1 hook (call 0x294F0437BAC (xsbody))
+09:54:29.506 [FH2MP] hooked function 0x294F04309A0 (xstoken)
+09:54:29.536 [FH2MP] enabled 1 hook (function 0x294F04309A0 (xstoken))
+09:54:29.536 [FH2MP] hooked function 0x294F0430D90 (xstoken)
+09:54:29.565 [FH2MP] enabled 1 hook (function 0x294F0430D90 (xstoken))
+09:54:29.576 [FH2MP] hooked function game+0x17A5B00 (sdastr)
+09:54:29.604 [FH2MP] enabled 1 hook (function game+0x17A5B00 (sdastr))
+09:54:48.505 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+09:54:53.684 [FH2 Mouse & Keyboard] key icons: 36 shared pictures
+09:55:04.224 [FH2 Mouse & Keyboard] the menus run at 60 frames a second
+09:56:10.982 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+09:56:11.575 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+09:59:20.118 [MODS] showing the HUD's welcome (session 3 of 3 at most)
+10:02:25.192 [FH2 Mouse & Keyboard] Pause > Settings: Keyboard & Mouse tile added
+10:02:44.020 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+10:02:47.798 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+10:03:29.131 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+10:06:22.168 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+10:12:21.040 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+10:12:23.254 [FH2 Mouse & Keyboard] controller layout: the game's layout 1
+10:14:10.837 [FH2 Mouse & Keyboard] controller layout: the game's layout 1

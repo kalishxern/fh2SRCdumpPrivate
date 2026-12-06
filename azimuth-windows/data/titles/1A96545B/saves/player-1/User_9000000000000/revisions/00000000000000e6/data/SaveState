@@ -1,0 +1,2207 @@
+
+<ObjectDictionary>
+  <Object Id="BucketListState" Type="BucketListState">
+    <Property Name="LastActiveForMainland" Value="1"/>
+    <Property Name="LastActiveForIsland" Value="4"/>
+    <Property Name="LastNumberOfChallenges" Value="63"/>
+  </Object>
+  <Object Id="BucketListTutorial" Type="TutorialSaveState">
+    <Property Name="Seen" Value="true"/>
+  </Object>
+  <Object Id="CareerState" Type="CareerState">
+    <Property Name="ActiveCareerLocation" Value="Mainland"/>
+    <Property Name="CompletedEventRaceId" Value="-1"/>
+    <Property Name="RoadTripPlaythroughId" Value="2"/>
+    <Property Name="RoadTripLocation" Value="5"/>
+    <Property Name="DestinationSelectMode" Value="Scripted"/>
+    <Property Name="UserSelectedNextLocation" Value="0"/>
+    <Property Name="NumLocationsVisitedThisRoadTrip" Value="2"/>
+    <Property Name="NumScriptedPlaythroughsCompleted" Value="1"/>
+    <Property Name="RoadTripStarted" Value="true"/>
+    <Property Name="CurrentCampaign" Value="141"/>
+    <Property Name="CurrentIslandCampaign" Value="216"/>
+    <Property Name="BlockingEventId" Value="-1"/>
+    <Property Name="PendingFinalEvent" Value="false"/>
+    <Property Name="PendingIslandFinalEvent" Value="false"/>
+    <Property Name="PendingFinalSlamDown" Value="false"/>
+    <Property Name="PendingIslandFinalSlamDown" Value="false"/>
+    <Property Name="WonFirstFinal" Value="false"/>
+    <Property Name="WonFirstIslandFinal" Value="false"/>
+    <Property Name="WonSecondFinal" Value="false"/>
+    <Property Name="WonSecondIslandFinal" Value="false"/>
+    <Property Name="ChampionshipsPlayedCount" Value="4"/>
+    <Property Name="IslandChampionshipsPlayedCount" Value="1"/>
+    <Property Name="RoadTripCreatorUnlocked" Value="false"/>
+  </Object>
+  <Object Id="ChampionshipDrivatarsState" Type="ChampionshipDrivatarsState"/>
+  <Object Id="CurrentCarState" Type="CurrentCarState">
+    <Property Name="TopSpeed" Value="0"/>
+    <Property Name="TimeDriven" Value="0"/>
+    <Property Name="DistDriven" Value="0"/>
+    <Property Name="TimeDrivenInFirst" Value="0"/>
+  </Object>
+  <Object Id="CurrentDestinationState" Type="CurrentDestinationState">
+    <Property Name="SpeedTrapsAndZonesTriggered" Value="0"/>
+    <Property Name="MostCollisionsInRace" Value="0"/>
+    <Property Name="HighestSkillChainScore" Value="0"/>
+    <Property Name="NumUltimateDrifts" Value="0"/>
+    <Property Name="NumUltimateSpeeds" Value="0"/>
+    <Property Name="NumUltimateDrafts" Value="0"/>
+    <Property Name="NumUltimatePasses" Value="0"/>
+    <Property Name="NumUltimateBurnouts" Value="0"/>
+    <Property Name="NumUltimateAirs" Value="0"/>
+    <Property Name="NumUltimateTwoWheels" Value="0"/>
+    <Property Name="NumUltimateEDrifts" Value="0"/>
+    <Property Name="NumUltimateNearMisses" Value="0"/>
+    <Property Name="NumUltimateWreckages" Value="0"/>
+    <Property Name="NumUltimateOneEighties" Value="0"/>
+    <Property Name="NumUltimateJTurns" Value="0"/>
+    <Property Name="BiggestAir" Value="0"/>
+    <Property Name="LongestDrift" Value="0"/>
+    <Property Name="TimeLastVisited" Value="0"/>
+  </Object>
+  <Object Id="DIALOGUE_AeroIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="21242"/>
+    <Property Name="TimeLastPlayed" Value="44.3002"/>
+  </Object>
+  <Object Id="DIALOGUE_AssistIntro1" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="14064"/>
+    <Property Name="TimeLastPlayed" Value="8.776"/>
+  </Object>
+  <Object Id="DIALOGUE_AutoshowGreet" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="3"/>
+    <Property Name="VariationSeed" Value="32303"/>
+    <Property Name="TimeLastPlayed" Value="240.97"/>
+  </Object>
+  <Object Id="DIALOGUE_AutoshowOpen" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="1443"/>
+    <Property Name="TimeLastPlayed" Value="62.8621"/>
+  </Object>
+  <Object Id="DIALOGUE_BarnFind9Available" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_BarnFind9Seen" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_BarnFindRumour9" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="24116"/>
+    <Property Name="TimeLastPlayed" Value="146.767"/>
+  </Object>
+  <Object Id="DIALOGUE_BenDrivatarIntro2" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="26258"/>
+    <Property Name="TimeLastPlayed" Value="10.7263"/>
+  </Object>
+  <Object Id="DIALOGUE_BonusBoardsDJ" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_BountyLose" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="8794"/>
+    <Property Name="TimeLastPlayed" Value="269.351"/>
+  </Object>
+  <Object Id="DIALOGUE_BountyPreRace" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="21906"/>
+    <Property Name="TimeLastPlayed" Value="268.764"/>
+  </Object>
+  <Object Id="DIALOGUE_BountyWin" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="11018"/>
+    <Property Name="TimeLastPlayed" Value="270.812"/>
+  </Object>
+  <Object Id="DIALOGUE_BucketlistDJ" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_BucketlistFail" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="28781"/>
+    <Property Name="TimeLastPlayed" Value="305.611"/>
+  </Object>
+  <Object Id="DIALOGUE_BucketlistRemindAlt" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_BucketlistSuccess" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="17863"/>
+    <Property Name="TimeLastPlayed" Value="47.5537"/>
+  </Object>
+  <Object Id="DIALOGUE_BucketlistSuccess2" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="28798"/>
+    <Property Name="TimeLastPlayed" Value="47.7968"/>
+  </Object>
+  <Object Id="DIALOGUE_BucketlistTutorial" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="12340"/>
+    <Property Name="TimeLastPlayed" Value="46.3011"/>
+  </Object>
+  <Object Id="DIALOGUE_CarMeetEntered_event_dummy" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="8"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_CarMeetOffline" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="14410"/>
+    <Property Name="TimeLastPlayed" Value="140.407"/>
+  </Object>
+  <Object Id="DIALOGUE_Champ1Sports" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="14443"/>
+    <Property Name="TimeLastPlayed" Value="19.3502"/>
+  </Object>
+  <Object Id="DIALOGUE_Champ1ThreeRace" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="32274"/>
+    <Property Name="TimeLastPlayed" Value="19.3502"/>
+  </Object>
+  <Object Id="DIALOGUE_ChampEncourageWin" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="2"/>
+    <Property Name="VariationSeed" Value="27566"/>
+    <Property Name="TimeLastPlayed" Value="326.042"/>
+  </Object>
+  <Object Id="DIALOGUE_Championship3_FirstEvent" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="27475"/>
+    <Property Name="TimeLastPlayed" Value="20.0214"/>
+  </Object>
+  <Object Id="DIALOGUE_Championship4" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="30327"/>
+    <Property Name="TimeLastPlayed" Value="25.4049"/>
+  </Object>
+  <Object Id="DIALOGUE_ChampionshipWin" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="21060"/>
+    <Property Name="TimeLastPlayed" Value="330.056"/>
+  </Object>
+  <Object Id="DIALOGUE_CircuitIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="350.295"/>
+  </Object>
+  <Object Id="DIALOGUE_ConversionIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="9487"/>
+    <Property Name="TimeLastPlayed" Value="44.0808"/>
+  </Object>
+  <Object Id="DIALOGUE_DJAwardsParty1" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_DJInitialIE" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="2683"/>
+    <Property Name="TimeLastPlayed" Value="4.96663"/>
+  </Object>
+  <Object Id="DIALOGUE_DJRoadTripDest1" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_DJRoadTripDest2" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_DJRoadTripDest3" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_DJRoadTripDest5" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_DJRoadTripDest6" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_DJShowcase1" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_DJShowcase2" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_DJSunnyMorning" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="2"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_DJWeatherSunny" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="2"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_DrivetrainIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="18356"/>
+    <Property Name="TimeLastPlayed" Value="263.236"/>
+  </Object>
+  <Object Id="DIALOGUE_EngineIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="29215"/>
+    <Property Name="TimeLastPlayed" Value="43.02"/>
+  </Object>
+  <Object Id="DIALOGUE_FerryIntro1" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="24353"/>
+    <Property Name="TimeLastPlayed" Value="1.25876"/>
+  </Object>
+  <Object Id="DIALOGUE_FerryIntro2" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="14567"/>
+    <Property Name="TimeLastPlayed" Value="1.57602"/>
+  </Object>
+  <Object Id="DIALOGUE_FerryIntro3" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="8533"/>
+    <Property Name="TimeLastPlayed" Value="1.80931"/>
+  </Object>
+  <Object Id="DIALOGUE_FerryIntro4" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="20526"/>
+    <Property Name="TimeLastPlayed" Value="1.87632"/>
+  </Object>
+  <Object Id="DIALOGUE_FinaleProgress1DJ" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_FirstAwardsParty2" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="25247"/>
+    <Property Name="TimeLastPlayed" Value="280.481"/>
+  </Object>
+  <Object Id="DIALOGUE_FirstCar" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="12775"/>
+    <Property Name="TimeLastPlayed" Value="6.68669"/>
+  </Object>
+  <Object Id="DIALOGUE_FirstCarMeet" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="29442"/>
+    <Property Name="TimeLastPlayed" Value="132.179"/>
+  </Object>
+  <Object Id="DIALOGUE_FirstCarMeetAlt" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="7"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_FirstChampRace" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="241"/>
+    <Property Name="TimeLastPlayed" Value="24.43"/>
+  </Object>
+  <Object Id="DIALOGUE_FirstChampionshipWin" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="3257"/>
+    <Property Name="TimeLastPlayed" Value="40.3393"/>
+  </Object>
+  <Object Id="DIALOGUE_FirstRaceNotCC" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="20764"/>
+    <Property Name="TimeLastPlayed" Value="22.2926"/>
+  </Object>
+  <Object Id="DIALOGUE_FirstcarConfirmE" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="1158"/>
+    <Property Name="TimeLastPlayed" Value="7.60956"/>
+  </Object>
+  <Object Id="DIALOGUE_FreeRoamInviteDelayed" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_FreeRoamInviteX" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_GarageGreet" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="3"/>
+    <Property Name="VariationSeed" Value="8327"/>
+    <Property Name="TimeLastPlayed" Value="292.058"/>
+  </Object>
+  <Object Id="DIALOGUE_GarageIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="21038"/>
+    <Property Name="TimeLastPlayed" Value="42.7945"/>
+  </Object>
+  <Object Id="DIALOGUE_GarageOpen" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="4482"/>
+    <Property Name="TimeLastPlayed" Value="20.2722"/>
+  </Object>
+  <Object Id="DIALOGUE_GenericFirstChamp" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="4003"/>
+    <Property Name="TimeLastPlayed" Value="233.631"/>
+  </Object>
+  <Object Id="DIALOGUE_GreenWristbandDJ" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_GreenWristbandUnlock" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="8447"/>
+    <Property Name="TimeLastPlayed" Value="302.312"/>
+  </Object>
+  <Object Id="DIALOGUE_HeatsUpdateBottom3" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="14997"/>
+    <Property Name="TimeLastPlayed" Value="12.5684"/>
+  </Object>
+  <Object Id="DIALOGUE_HighCleanScore" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="30446"/>
+    <Property Name="TimeLastPlayed" Value="355.654"/>
+  </Object>
+  <Object Id="DIALOGUE_HighSkillScore" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_HorizonFinaleReveal" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="21686"/>
+    <Property Name="TimeLastPlayed" Value="40.5907"/>
+  </Object>
+  <Object Id="DIALOGUE_HorizonHeatsIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="24386"/>
+    <Property Name="TimeLastPlayed" Value="10.9687"/>
+  </Object>
+  <Object Id="DIALOGUE_HorizonHeatsWin" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="6985"/>
+    <Property Name="TimeLastPlayed" Value="13.3197"/>
+  </Object>
+  <Object Id="DIALOGUE_HorizonRecc2" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="13475"/>
+    <Property Name="TimeLastPlayed" Value="281.935"/>
+  </Object>
+  <Object Id="DIALOGUE_HorizonRecc3" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_HorizonRecc4" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_HorizonRecc5" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_HorizonReccIE1" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="23169"/>
+    <Property Name="TimeLastPlayed" Value="141.482"/>
+  </Object>
+  <Object Id="DIALOGUE_HorizonReccIEAutoshow" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="2181"/>
+    <Property Name="TimeLastPlayed" Value="141.872"/>
+  </Object>
+  <Object Id="DIALOGUE_HorizonReccIEConfirm" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="22764"/>
+    <Property Name="TimeLastPlayed" Value="142.469"/>
+  </Object>
+  <Object Id="DIALOGUE_HorizonReccIEGarage" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_HorizonReccIEViewAll" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="12659"/>
+    <Property Name="TimeLastPlayed" Value="141.696"/>
+  </Object>
+  <Object Id="DIALOGUE_IneligibleCar" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="2"/>
+    <Property Name="VariationSeed" Value="779"/>
+    <Property Name="TimeLastPlayed" Value="258.007"/>
+  </Object>
+  <Object Id="DIALOGUE_InitialDriveAlt" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="14577"/>
+    <Property Name="TimeLastPlayed" Value="3.74013"/>
+  </Object>
+  <Object Id="DIALOGUE_InitialExperience2" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="5.40513"/>
+  </Object>
+  <Object Id="DIALOGUE_Interview1" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_LowCleanScore" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_LowSkillScore" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_MapFirstRoadTrip" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_MapScreen1a" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="13456"/>
+    <Property Name="TimeLastPlayed" Value="19.3502"/>
+  </Object>
+  <Object Id="DIALOGUE_MapTutorial2" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="738"/>
+    <Property Name="TimeLastPlayed" Value="7.70743"/>
+  </Object>
+  <Object Id="DIALOGUE_MapTutorial3" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="4690"/>
+    <Property Name="TimeLastPlayed" Value="8.08253"/>
+  </Object>
+  <Object Id="DIALOGUE_MissedCheckpoint" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="16013"/>
+    <Property Name="TimeLastPlayed" Value="326.809"/>
+  </Object>
+  <Object Id="DIALOGUE_ModernSupercarsIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="9938"/>
+    <Property Name="TimeLastPlayed" Value="339.894"/>
+  </Object>
+  <Object Id="DIALOGUE_MontellinoCarMeetIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="26559"/>
+    <Property Name="TimeLastPlayed" Value="296.988"/>
+  </Object>
+  <Object Id="DIALOGUE_NiceCarMeetIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="24881"/>
+    <Property Name="TimeLastPlayed" Value="140.233"/>
+  </Object>
+  <Object Id="DIALOGUE_NiceIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="22804"/>
+    <Property Name="TimeLastPlayed" Value="58.4026"/>
+  </Object>
+  <Object Id="DIALOGUE_PDLC_BackToHub" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="910"/>
+    <Property Name="TimeLastPlayed" Value="234.258"/>
+  </Object>
+  <Object Id="DIALOGUE_PDLC_CarChamp" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="29321"/>
+    <Property Name="TimeLastPlayed" Value="228.276"/>
+  </Object>
+  <Object Id="DIALOGUE_PDLC_FirstEventSelect" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="10352"/>
+    <Property Name="TimeLastPlayed" Value="228.475"/>
+  </Object>
+  <Object Id="DIALOGUE_PDLC_Heats1altB" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="1826"/>
+    <Property Name="TimeLastPlayed" Value="225.876"/>
+  </Object>
+  <Object Id="DIALOGUE_PDLC_IE1" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="13287"/>
+    <Property Name="TimeLastPlayed" Value="136.26"/>
+  </Object>
+  <Object Id="DIALOGUE_PDLC_IE4" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="31456"/>
+    <Property Name="TimeLastPlayed" Value="135.749"/>
+  </Object>
+  <Object Id="DIALOGUE_PDLC_IE5" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="22159"/>
+    <Property Name="TimeLastPlayed" Value="135.965"/>
+  </Object>
+  <Object Id="DIALOGUE_PDLC_IE_ChampIntro1" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="14565"/>
+    <Property Name="TimeLastPlayed" Value="227.759"/>
+  </Object>
+  <Object Id="DIALOGUE_PDLC_IE_ChampIntro2" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="6978"/>
+    <Property Name="TimeLastPlayed" Value="227.759"/>
+  </Object>
+  <Object Id="DIALOGUE_PDLC_IE_ChampIntro3" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="25014"/>
+    <Property Name="TimeLastPlayed" Value="227.759"/>
+  </Object>
+  <Object Id="DIALOGUE_PDLC_IE_ChampIntro4" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="16286"/>
+    <Property Name="TimeLastPlayed" Value="227.759"/>
+  </Object>
+  <Object Id="DIALOGUE_PDLC_PostChamp1" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="21049"/>
+    <Property Name="TimeLastPlayed" Value="233.736"/>
+  </Object>
+  <Object Id="DIALOGUE_PDLC_PostRace" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="233.282"/>
+  </Object>
+  <Object Id="DIALOGUE_PDLC_PrePurchase" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="18712"/>
+    <Property Name="TimeLastPlayed" Value="135.548"/>
+  </Object>
+  <Object Id="DIALOGUE_PDLC_RallyRush" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="14072"/>
+    <Property Name="TimeLastPlayed" Value="229.608"/>
+  </Object>
+  <Object Id="DIALOGUE_PlatformIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="11309"/>
+    <Property Name="TimeLastPlayed" Value="44.5288"/>
+  </Object>
+  <Object Id="DIALOGUE_PostRaceCongrats" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="14"/>
+    <Property Name="VariationSeed" Value="20055"/>
+    <Property Name="TimeLastPlayed" Value="355.065"/>
+  </Object>
+  <Object Id="DIALOGUE_PostSecondRace" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="15541"/>
+    <Property Name="TimeLastPlayed" Value="34.6011"/>
+  </Object>
+  <Object Id="DIALOGUE_PreShowcaseDJ3" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_PreShowcaseDJ4" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_PromoFirstPhoto" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="24095"/>
+    <Property Name="TimeLastPlayed" Value="290.722"/>
+  </Object>
+  <Object Id="DIALOGUE_PromoIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="24388"/>
+    <Property Name="TimeLastPlayed" Value="290.231"/>
+  </Object>
+  <Object Id="DIALOGUE_PromoNoNewCar" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="13054"/>
+    <Property Name="TimeLastPlayed" Value="334.249"/>
+  </Object>
+  <Object Id="DIALOGUE_RaceEncounterTutorialNotFriend" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="5521"/>
+    <Property Name="TimeLastPlayed" Value="78.5647"/>
+  </Object>
+  <Object Id="DIALOGUE_RadioUnlock" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="1664"/>
+    <Property Name="TimeLastPlayed" Value="8.14314"/>
+  </Object>
+  <Object Id="DIALOGUE_RadioUnlock2" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="29950"/>
+    <Property Name="TimeLastPlayed" Value="283.49"/>
+  </Object>
+  <Object Id="DIALOGUE_RadioUnlock3" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="9516"/>
+    <Property Name="TimeLastPlayed" Value="54.0316"/>
+  </Object>
+  <Object Id="DIALOGUE_RadioUnlock4" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="27524"/>
+    <Property Name="TimeLastPlayed" Value="143.138"/>
+  </Object>
+  <Object Id="DIALOGUE_RadioUnlock5" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="15570"/>
+    <Property Name="TimeLastPlayed" Value="277.504"/>
+  </Object>
+  <Object Id="DIALOGUE_RewardBoardTutorial" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_RewardBoardTutorial_NotDJ" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="27.3229"/>
+  </Object>
+  <Object Id="DIALOGUE_RoadTripDepart" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="277.505"/>
+  </Object>
+  <Object Id="DIALOGUE_RoadTripDest1Montellino" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="29920"/>
+    <Property Name="TimeLastPlayed" Value="283.491"/>
+  </Object>
+  <Object Id="DIALOGUE_RoadTripFinishedMontellino" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="26232"/>
+    <Property Name="TimeLastPlayed" Value="331.729"/>
+  </Object>
+  <Object Id="DIALOGUE_RoadTripSaintMartin" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="1116"/>
+    <Property Name="TimeLastPlayed" Value="335.675"/>
+  </Object>
+  <Object Id="DIALOGUE_SaintMartinCarMeetIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="22294"/>
+    <Property Name="TimeLastPlayed" Value="356.775"/>
+  </Object>
+  <Object Id="DIALOGUE_ScrambleIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="22394"/>
+    <Property Name="TimeLastPlayed" Value="315.58"/>
+  </Object>
+  <Object Id="DIALOGUE_SecondCarMeet" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_SecondChampionshipWin" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="1799"/>
+    <Property Name="TimeLastPlayed" Value="131.064"/>
+  </Object>
+  <Object Id="DIALOGUE_SecondRaceStartA" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="3333"/>
+    <Property Name="TimeLastPlayed" Value="31.4785"/>
+  </Object>
+  <Object Id="DIALOGUE_Showcase1Advice" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="23530"/>
+    <Property Name="TimeLastPlayed" Value="49.9175"/>
+  </Object>
+  <Object Id="DIALOGUE_Showcase1Unlocked" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="14684"/>
+    <Property Name="TimeLastPlayed" Value="41.3609"/>
+  </Object>
+  <Object Id="DIALOGUE_Showcase2Advice" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="30105"/>
+    <Property Name="TimeLastPlayed" Value="273.739"/>
+  </Object>
+  <Object Id="DIALOGUE_ShowcaseAerialDisplay2" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="8520"/>
+    <Property Name="TimeLastPlayed" Value="49.7865"/>
+  </Object>
+  <Object Id="DIALOGUE_ShowcaseCongrats" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="435"/>
+    <Property Name="TimeLastPlayed" Value="52.6255"/>
+  </Object>
+  <Object Id="DIALOGUE_ShowcasePostrace_1" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="2988"/>
+    <Property Name="TimeLastPlayed" Value="276.688"/>
+  </Object>
+  <Object Id="DIALOGUE_ShowcaseSteamTrain2" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="24974"/>
+    <Property Name="TimeLastPlayed" Value="273.6"/>
+  </Object>
+  <Object Id="DIALOGUE_ShowcaseTutorial" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="2"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_ShowcaseWon" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="3635"/>
+    <Property Name="TimeLastPlayed" Value="52.8807"/>
+  </Object>
+  <Object Id="DIALOGUE_SignUpTut" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="2918"/>
+    <Property Name="TimeLastPlayed" Value="10.404"/>
+  </Object>
+  <Object Id="DIALOGUE_SisteronCarMeetIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="12791"/>
+    <Property Name="TimeLastPlayed" Value="218.867"/>
+  </Object>
+  <Object Id="DIALOGUE_SkillPointAvailableALT" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="16959"/>
+    <Property Name="TimeLastPlayed" Value="15.8745"/>
+  </Object>
+  <Object Id="DIALOGUE_SkillPointEarnedNew" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="3"/>
+    <Property Name="VariationSeed" Value="12999"/>
+    <Property Name="TimeLastPlayed" Value="313.201"/>
+  </Object>
+  <Object Id="DIALOGUE_SkillPointEarnedNewView" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="313.201"/>
+  </Object>
+  <Object Id="DIALOGUE_SkillTree1" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="19821"/>
+    <Property Name="TimeLastPlayed" Value="15.9612"/>
+  </Object>
+  <Object Id="DIALOGUE_SkillTree2" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="17852"/>
+    <Property Name="TimeLastPlayed" Value="16.1553"/>
+  </Object>
+  <Object Id="DIALOGUE_SkillsIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="7124"/>
+    <Property Name="TimeLastPlayed" Value="14.5126"/>
+  </Object>
+  <Object Id="DIALOGUE_SkillsTutorial3" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="17840"/>
+    <Property Name="TimeLastPlayed" Value="27.232"/>
+  </Object>
+  <Object Id="DIALOGUE_SpeedTrapTutorial" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="16571"/>
+    <Property Name="TimeLastPlayed" Value="9.37326"/>
+  </Object>
+  <Object Id="DIALOGUE_SpeedZoneTutorialSpeedTrapCompleted" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="1750"/>
+    <Property Name="TimeLastPlayed" Value="27.728"/>
+  </Object>
+  <Object Id="DIALOGUE_SprintIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="10871"/>
+    <Property Name="TimeLastPlayed" Value="80.0454"/>
+  </Object>
+  <Object Id="DIALOGUE_StreetRaceIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="15069"/>
+    <Property Name="TimeLastPlayed" Value="119.095"/>
+  </Object>
+  <Object Id="DIALOGUE_SuperGTCarsIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="29070"/>
+    <Property Name="TimeLastPlayed" Value="146.401"/>
+  </Object>
+  <Object Id="DIALOGUE_SuperSaloonsIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="18397"/>
+    <Property Name="TimeLastPlayed" Value="289.706"/>
+  </Object>
+  <Object Id="DIALOGUE_ThirdChampionshipWin" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="528"/>
+    <Property Name="TimeLastPlayed" Value="267.421"/>
+  </Object>
+  <Object Id="DIALOGUE_ThirdRaceCC" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="30501"/>
+    <Property Name="TimeLastPlayed" Value="36.501"/>
+  </Object>
+  <Object Id="DIALOGUE_TrailRaceIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="22863"/>
+    <Property Name="TimeLastPlayed" Value="298.814"/>
+  </Object>
+  <Object Id="DIALOGUE_TrainShowcaseMarker" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="14405"/>
+    <Property Name="TimeLastPlayed" Value="268.141"/>
+  </Object>
+  <Object Id="DIALOGUE_TuningIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="26239"/>
+    <Property Name="TimeLastPlayed" Value="26.5794"/>
+  </Object>
+  <Object Id="DIALOGUE_TyresIntro" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="31615"/>
+    <Property Name="TimeLastPlayed" Value="43.6482"/>
+  </Object>
+  <Object Id="DIALOGUE_WeatherIntro1" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="13226"/>
+    <Property Name="TimeLastPlayed" Value="16.6597"/>
+  </Object>
+  <Object Id="DIALOGUE_WheelspinIntroView" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="26495"/>
+    <Property Name="TimeLastPlayed" Value="27.7136"/>
+  </Object>
+  <Object Id="DIALOGUE_WheelspinView" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="4"/>
+    <Property Name="VariationSeed" Value="26730"/>
+    <Property Name="TimeLastPlayed" Value="320.808"/>
+  </Object>
+  <Object Id="DIALOGUE_WheelspinsView" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="4556"/>
+    <Property Name="TimeLastPlayed" Value="241.181"/>
+  </Object>
+  <Object Id="DIALOGUE_WrongCar" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="2"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="241.936"/>
+  </Object>
+  <Object Id="DIALOGUE_YellowWristbandDJ" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_YouCanChangeCar1" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="9"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="-3.40282e+038"/>
+  </Object>
+  <Object Id="DIALOGUE_YouCanChangeCar2" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="13429"/>
+    <Property Name="TimeLastPlayed" Value="341.188"/>
+  </Object>
+  <Object Id="DIALOGUE_YouCanChangeCar3" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="1"/>
+    <Property Name="VariationSeed" Value="20348"/>
+    <Property Name="TimeLastPlayed" Value="302.648"/>
+  </Object>
+  <Object Id="DIALOGUE_ie_first_race_select_destination" Type="DialogueSaveState">
+    <Property Name="PlayCount" Value="0"/>
+    <Property Name="VariationSeed" Value="-1"/>
+    <Property Name="TimeLastPlayed" Value="7.70743"/>
+  </Object>
+  <Object Id="DialogueEventHandlerRivalsComponentSaveState" Type="DialogueEventHandlerRivalsComponentSaveState">
+    <Property Name="NumRivalRacesDeclinedInARow" Value="0"/>
+  </Object>
+  <Object Id="DialogueModuleSaveState" Type="DialogueModuleSaveState">
+    <Property Name="DialogueTime" Value="356.94"/>
+  </Object>
+  <Object Id="ForzaEconomyState" Type="ForzaEconomyState">
+    <Property Name="CreditDestinationBonus" Value="30000"/>
+    <Property Name="CreditDestinationFalloff" Value="2000"/>
+    <Property Name="SubmitXpFrequency" Value="300000"/>
+    <Property Name="XPPerKmOffline" Value="800"/>
+    <Property Name="XPPerKmOnline" Value="640"/>
+    <Property Name="CreditsPerKm" Value="960"/>
+    <Property Name="MinimumFinishlineXP" Value="0"/>
+    <Property Name="TombolaPrizeScale" Value="1"/>
+    <Property Name="HorizonPromoBonusScale" Value="1"/>
+    <Property Name="TokensEnabled" Value="false"/>
+    <Property Name="XboxMusicEnabled" Value="false"/>
+  </Object>
+  <Object Id="GameDVRState" Type="GameDVRState"/>
+  <Object Id="Garage" Type="StringArrayState">
+    <Property Name="StringArray" Value=""/>
+  </Object>
+  <Object Id="IslandChampionshipDrivatarsState" Type="ChampionshipDrivatarsState"/>
+  <Object Id="LiveryUGCSaveState" Type="UGCSaveState">
+    <Property Name="TimeSpentWithUGC" Value="0"/>
+    <Property Name="CurrentContainerName" Value=""/>
+  </Object>
+  <Object Id="PlayerState" Type="PlayerState">
+    <Property Name="PlayerPosition" Value="1017.3,136.45,-1799.88"/>
+    <Property Name="PlayerFacing" Value="-0.198842,-0.0655642,-0.977836"/>
+    <Property Name="RestoreFacingNextEvent" Value="false"/>
+    <Property Name="LastAnnaRecommendation" Value=""/>
+    <Property Name="SecondToLastAnnaRecommendation" Value=""/>
+    <Property Name="TreasureMapPurchased" Value="true"/>
+    <Property Name="IslandTreasureMapPurchased" Value="true"/>
+    <Property Name="LastTrackVisited" Value="542"/>
+  </Object>
+  <Object Id="RaceActivationTutorial" Type="TutorialSaveState">
+    <Property Name="Seen" Value="true"/>
+  </Object>
+  <Object Id="RaceEncounter" Type="RaceEncounterState">
+    <Property Name="VOState" Value="0"/>
+    <Property Name="NumberWon" Value="1"/>
+  </Object>
+  <Object Id="RaceEncounterVOComponentSaveState" Type="RaceEncounterVOComponentSaveState">
+    <Property Name="RaceHistoryBits" Value="0"/>
+    <Property Name="NumRaceResults" Value="0"/>
+  </Object>
+  <Object Id="RadioState" Type="RadioState">
+    <Property Name="PlayedMusic" Value="StationOff,0,0|Horizon Pulse,806510957,806510957|Bass Arena,4147853533,740905873|Horizon XS,729731448,1189855262|Radio Levante,4168071577,4168071577|Hospital Records,3068657496,3068657496|Ninja Tune,604430379,4188245103|Innovative Leisure,1390283168,4120761484|"/>
+    <Property Name="ActiveStation" Value="Innovative Leisure"/>
+    <Property Name="StationListenTime" Value="StationOff,0|Horizon Pulse,2503|Bass Arena,2073|Horizon XS,1458|Radio Levante,262|Hospital Records,1750|Ninja Tune,1087|Innovative Leisure,3644|"/>
+  </Object>
+  <Object Id="RestorePointState" Type="RestorePointState">
+    <Property Name="RestorePosition" Value="1017.3,136.478,-1799.88"/>
+    <Property Name="RestorePointFlow" Value="car_meet.enter_offline_car_meet_saintmartin"/>
+  </Object>
+  <Object Id="RoadDiscovery" Type="RoadDiscoveryState"/>
+  <Object Id="RoadDiscoveryIsland" Type="RoadDiscoveryState"/>
+  <Object Id="SpeedTrapTutorial" Type="TutorialSaveState">
+    <Property Name="Seen" Value="true"/>
+  </Object>
+  <Object Id="SpeedZoneTutorial" Type="TutorialSaveState">
+    <Property Name="Seen" Value="true"/>
+  </Object>
+  <Object Id="TombolaState" Type="TombolaState">
+    <Property Name="Seed" Value="599874875"/>
+    <Property Name="PrizeIndex" Value="17"/>
+    <Property Name="DoneInitialExperience" Value="false"/>
+    <Property Name="WonHyperPrize" Value="false"/>
+    <Property Name="Spins" Value="99"/>
+    <Property Name="NotificationRequired" Value="None"/>
+  </Object>
+  <Object Id="TuningUGCSaveState" Type="UGCSaveState">
+    <Property Name="TimeSpentWithUGC" Value="0"/>
+    <Property Name="CurrentContainerName" Value=""/>
+  </Object>
+  <Object Id="barn_find_01" Type="BarnFindState">
+    <Property Name="State" Value="Hidden"/>
+    <Property Name="TimeAtDiscovery" Value="-1"/>
+    <Property Name="RestorationTimeBonus" Value="0"/>
+    <Property Name="ShowMapElement" Value="true"/>
+    <Property Name="TimePassedSinceSpawned" Value="0"/>
+    <Property Name="TimePassedSinceFirstDriving" Value="0"/>
+    <Property Name="TimePassedSinceViewMapNotification" Value="0"/>
+    <Property Name="MapOpenedPostSpawn" Value="false"/>
+  </Object>
+  <Object Id="barn_find_02" Type="BarnFindState">
+    <Property Name="State" Value="Hidden"/>
+    <Property Name="TimeAtDiscovery" Value="-1"/>
+    <Property Name="RestorationTimeBonus" Value="0"/>
+    <Property Name="ShowMapElement" Value="true"/>
+    <Property Name="TimePassedSinceSpawned" Value="0"/>
+    <Property Name="TimePassedSinceFirstDriving" Value="0"/>
+    <Property Name="TimePassedSinceViewMapNotification" Value="0"/>
+    <Property Name="MapOpenedPostSpawn" Value="false"/>
+  </Object>
+  <Object Id="barn_find_03" Type="BarnFindState">
+    <Property Name="State" Value="Hidden"/>
+    <Property Name="TimeAtDiscovery" Value="-1"/>
+    <Property Name="RestorationTimeBonus" Value="0"/>
+    <Property Name="ShowMapElement" Value="true"/>
+    <Property Name="TimePassedSinceSpawned" Value="0"/>
+    <Property Name="TimePassedSinceFirstDriving" Value="0"/>
+    <Property Name="TimePassedSinceViewMapNotification" Value="0"/>
+    <Property Name="MapOpenedPostSpawn" Value="false"/>
+  </Object>
+  <Object Id="barn_find_04" Type="BarnFindState">
+    <Property Name="State" Value="Hidden"/>
+    <Property Name="TimeAtDiscovery" Value="-1"/>
+    <Property Name="RestorationTimeBonus" Value="0"/>
+    <Property Name="ShowMapElement" Value="true"/>
+    <Property Name="TimePassedSinceSpawned" Value="0"/>
+    <Property Name="TimePassedSinceFirstDriving" Value="0"/>
+    <Property Name="TimePassedSinceViewMapNotification" Value="0"/>
+    <Property Name="MapOpenedPostSpawn" Value="false"/>
+  </Object>
+  <Object Id="barn_find_05" Type="BarnFindState">
+    <Property Name="State" Value="Hidden"/>
+    <Property Name="TimeAtDiscovery" Value="-1"/>
+    <Property Name="RestorationTimeBonus" Value="0"/>
+    <Property Name="ShowMapElement" Value="true"/>
+    <Property Name="TimePassedSinceSpawned" Value="0"/>
+    <Property Name="TimePassedSinceFirstDriving" Value="0"/>
+    <Property Name="TimePassedSinceViewMapNotification" Value="0"/>
+    <Property Name="MapOpenedPostSpawn" Value="false"/>
+  </Object>
+  <Object Id="barn_find_06" Type="BarnFindState">
+    <Property Name="State" Value="Hidden"/>
+    <Property Name="TimeAtDiscovery" Value="-1"/>
+    <Property Name="RestorationTimeBonus" Value="0"/>
+    <Property Name="ShowMapElement" Value="true"/>
+    <Property Name="TimePassedSinceSpawned" Value="0"/>
+    <Property Name="TimePassedSinceFirstDriving" Value="0"/>
+    <Property Name="TimePassedSinceViewMapNotification" Value="0"/>
+    <Property Name="MapOpenedPostSpawn" Value="false"/>
+  </Object>
+  <Object Id="barn_find_07" Type="BarnFindState">
+    <Property Name="State" Value="Hidden"/>
+    <Property Name="TimeAtDiscovery" Value="-1"/>
+    <Property Name="RestorationTimeBonus" Value="0"/>
+    <Property Name="ShowMapElement" Value="true"/>
+    <Property Name="TimePassedSinceSpawned" Value="0"/>
+    <Property Name="TimePassedSinceFirstDriving" Value="0"/>
+    <Property Name="TimePassedSinceViewMapNotification" Value="0"/>
+    <Property Name="MapOpenedPostSpawn" Value="false"/>
+  </Object>
+  <Object Id="barn_find_08" Type="BarnFindState">
+    <Property Name="State" Value="Hidden"/>
+    <Property Name="TimeAtDiscovery" Value="-1"/>
+    <Property Name="RestorationTimeBonus" Value="0"/>
+    <Property Name="ShowMapElement" Value="true"/>
+    <Property Name="TimePassedSinceSpawned" Value="0"/>
+    <Property Name="TimePassedSinceFirstDriving" Value="0"/>
+    <Property Name="TimePassedSinceViewMapNotification" Value="0"/>
+    <Property Name="MapOpenedPostSpawn" Value="false"/>
+  </Object>
+  <Object Id="barn_find_09" Type="BarnFindState">
+    <Property Name="State" Value="Spawned"/>
+    <Property Name="TimeAtDiscovery" Value="-1"/>
+    <Property Name="RestorationTimeBonus" Value="0"/>
+    <Property Name="ShowMapElement" Value="true"/>
+    <Property Name="TimePassedSinceSpawned" Value="2720.42"/>
+    <Property Name="TimePassedSinceFirstDriving" Value="0"/>
+    <Property Name="TimePassedSinceViewMapNotification" Value="46.3119"/>
+    <Property Name="MapOpenedPostSpawn" Value="true"/>
+  </Object>
+  <Object Id="barn_find_10" Type="BarnFindState">
+    <Property Name="State" Value="Hidden"/>
+    <Property Name="TimeAtDiscovery" Value="-1"/>
+    <Property Name="RestorationTimeBonus" Value="0"/>
+    <Property Name="ShowMapElement" Value="true"/>
+    <Property Name="TimePassedSinceSpawned" Value="0"/>
+    <Property Name="TimePassedSinceFirstDriving" Value="0"/>
+    <Property Name="TimePassedSinceViewMapNotification" Value="0"/>
+    <Property Name="MapOpenedPostSpawn" Value="false"/>
+  </Object>
+  <Object Id="barn_find_restoration" Type="GameTimeState">
+    <Property Name="ActiveTime" Value="3440.47"/>
+  </Object>
+  <Object Id="barn_find_spawning" Type="BarnFindSpawningState">
+    <Property Name="TimeOfLastSpawn" Value="3539.86"/>
+    <Property Name="TimeOfInitialEvent" Value="0"/>
+    <Property Name="SpawnedInitialBarnFind" Value="true"/>
+    <Property Name="SpawnedIslandBarnFind" Value="false"/>
+  </Object>
+  <Object Id="bucket_list_slot_01" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_01_549" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_02_549" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_03" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="false"/>
+  </Object>
+  <Object Id="bucket_list_slot_03_549" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_04_549" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_06" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_06_549" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_07_549" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_08" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_08_549" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_09" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_10" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_11" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_12" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_13" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_14" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_15" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_17" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_18" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_19" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_20" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_21" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_22" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_23" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_24" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_26" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_27" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_28" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_29" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_30" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_31" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_33" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_35" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_44" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_45" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_46" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_47" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_48" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_49" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_50" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_54" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_55" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_56" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_58" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="bucket_list_slot_62" Type="BucketListSlotState">
+    <Property Name="Discovered" Value="true"/>
+  </Object>
+  <Object Id="car_meets_global" Type="CarMeetState">
+    <Property Name="NumCarMeetsVisited" Value="0"/>
+  </Object>
+  <Object Id="discount_board_travel_001" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Collected"/>
+  </Object>
+  <Object Id="discount_board_travel_002" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_003" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_004" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_005" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_006" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_007" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_008" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Collected"/>
+  </Object>
+  <Object Id="discount_board_travel_009" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_010" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Collected"/>
+  </Object>
+  <Object Id="discount_board_travel_011" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_012" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_013" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_014" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_015" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_016" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_017" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_018" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_019" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_020" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_021" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_022" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_023" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_024" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_025" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_026" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_027" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_028" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_029" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_030" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_031" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_032" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_033" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Collected"/>
+  </Object>
+  <Object Id="discount_board_travel_034" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_035" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_036" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_037" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_038" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Collected"/>
+  </Object>
+  <Object Id="discount_board_travel_039" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_040" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_041" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_042" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Collected"/>
+  </Object>
+  <Object Id="discount_board_travel_043" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_044" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_045" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_046" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_047" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_048" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_049" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_travel_050" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_001" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_002" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_003" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_004" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_005" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_006" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_007" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_008" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_009" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_010" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_011" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_012" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_013" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_014" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_015" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_016" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_017" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_018" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_019" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_020" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_021" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_022" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_023" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_024" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_upgrades_025" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_001" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_002" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_003" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_004" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_005" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_006" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Collected"/>
+  </Object>
+  <Object Id="discount_board_xp_a_007" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_008" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_009" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_010" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_011" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_012" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_013" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_014" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Collected"/>
+  </Object>
+  <Object Id="discount_board_xp_a_015" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_016" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_017" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_018" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_019" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_020" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_021" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_022" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_023" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_024" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_025" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_026" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_027" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_028" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_029" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_030" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_031" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_032" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_033" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_034" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_035" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_036" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_037" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_038" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_039" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_040" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_041" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_042" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_043" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_044" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_045" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_046" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_047" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_048" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Collected"/>
+  </Object>
+  <Object Id="discount_board_xp_a_049" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_a_050" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Collected"/>
+  </Object>
+  <Object Id="discount_board_xp_b_001" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_002" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Collected"/>
+  </Object>
+  <Object Id="discount_board_xp_b_003" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_004" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_005" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_006" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_007" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_008" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_009" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_010" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_011" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_012" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_013" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_014" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_015" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_016" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_017" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_018" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_019" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_020" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_021" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_022" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_023" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_024" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_025" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_026" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_027" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_028" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_029" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_030" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_031" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_032" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_033" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_034" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_b_035" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_c_001" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_c_002" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_c_003" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_c_004" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_c_005" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_c_006" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_c_007" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_c_008" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_c_009" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_c_010" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_c_011" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_c_012" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_c_013" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_c_014" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="discount_board_xp_c_015" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="global_gameplay_time" Type="GameTimeState">
+    <Property Name="ActiveTime" Value="8506.71"/>
+  </Object>
+  <Object Id="iestate" Type="IESaveState">
+    <Property Name="IEState" Value="Complete"/>
+    <Property Name="HideAllEvents" Value="false"/>
+    <Property Name="IntroducedMultiplayer" Value="false"/>
+    <Property Name="IntroducedSkills" Value="true"/>
+    <Property Name="IntroducedSkillsToken" Value="true"/>
+    <Property Name="IntroducedHorizonPromo" Value="true"/>
+    <Property Name="IntroducedBucketlist" Value="true"/>
+    <Property Name="IntroducedBucketlistTutorial" Value="true"/>
+    <Property Name="ClubsIntroducible" Value="true"/>
+    <Property Name="IntroducedClubs" Value="true"/>
+    <Property Name="IntroducedCarMeets" Value="true"/>
+    <Property Name="IntroducedRaceEncounters" Value="true"/>
+    <Property Name="IntroducedSpeedCameras" Value="true"/>
+    <Property Name="IntroducedFestival" Value="true"/>
+    <Property Name="IntroducedAutoshow" Value="true"/>
+    <Property Name="IntroducedRewardBoards" Value="true"/>
+    <Property Name="IntroducedDestinationHubs" Value="true"/>
+    <Property Name="IntroducedDJWeather" Value="true"/>
+    <Property Name="IntroducedRoadDiscovery" Value="true"/>
+    <Property Name="IntroducedRoadDiscoveryUI" Value="true"/>
+    <Property Name="IntroducedMap" Value="true"/>
+    <Property Name="IntroducedMapFilter" Value="true"/>
+    <Property Name="IntroducedANNA" Value="false"/>
+    <Property Name="IntroducedRivals" Value="true"/>
+    <Property Name="IntroducedEventCompletion" Value="true"/>
+    <Property Name="IntroducedCastelletto" Value="true"/>
+    <Property Name="IntroducedNice" Value="true"/>
+    <Property Name="IntroducedSisteron" Value="true"/>
+    <Property Name="IntroducedMontellino" Value="true"/>
+    <Property Name="IntroducedSaintMartin" Value="true"/>
+    <Property Name="IntroducedSanGimignano" Value="false"/>
+    <Property Name="IntroducedXboxMusic" Value="false"/>
+    <Property Name="IntroducedXboxMusicPlaylists" Value="false"/>
+    <Property Name="IntroducedDriverLabels" Value="true"/>
+    <Property Name="IntroducedTimeOfDay" Value="true"/>
+    <Property Name="IntroducedWeather" Value="true"/>
+    <Property Name="IntroducedRoadTripQuit" Value="true"/>
+    <Property Name="IntroducedIslandInstalled" Value="true"/>
+    <Property Name="IntroducedIslandPurchased" Value="true"/>
+    <Property Name="IntroducedIslandMultiplayer" Value="true"/>
+    <Property Name="IntroducedIslandBucketlist" Value="false"/>
+    <Property Name="IntroducedIslandBucketlistTutorial" Value="false"/>
+    <Property Name="IntroducedIslandBucketlistReveal" Value="false"/>
+    <Property Name="ShownNextBlockingEventMapReveal" Value="true"/>
+    <Property Name="SeenMapPrompt" Value="true"/>
+    <Property Name="SeenMapPromptIsland" Value="false"/>
+    <Property Name="DoneFirstChampionship" Value="true"/>
+    <Property Name="IntroducedSaveGame" Value="true"/>
+    <Property Name="UnlockedFirstShowcase" Value="true"/>
+    <Property Name="CompletedFirstShowcase" Value="true"/>
+    <Property Name="CompletedSecondShowcase" Value="true"/>
+    <Property Name="CompletedFirstCarMeet" Value="true"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_001" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_002" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_003" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_004" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_005" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_006" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_007" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_008" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_009" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_010" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_011" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_012" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_013" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_014" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_015" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_016" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Discovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_017" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_018" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_019" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_020" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_021" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_022" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_023" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_024" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="island_discount_board_upgrades_025" Type="DiscountBoardSaveState">
+    <Property Name="State" Value="Undiscovered"/>
+  </Object>
+  <Object Id="islandiestate" Type="IslandIESaveState">
+    <Property Name="IEState" Value="Complete"/>
+    <Property Name="HasAwardedInitialCar" Value="true"/>
+    <Property Name="HasAwardedGauntletCar" Value="false"/>
+  </Object>
+  <Object Id="pdlc_barn_find_01" Type="BarnFindState">
+    <Property Name="State" Value="Hidden"/>
+    <Property Name="TimeAtDiscovery" Value="-1"/>
+    <Property Name="RestorationTimeBonus" Value="0"/>
+    <Property Name="ShowMapElement" Value="true"/>
+    <Property Name="TimePassedSinceSpawned" Value="0"/>
+    <Property Name="TimePassedSinceFirstDriving" Value="0"/>
+    <Property Name="TimePassedSinceViewMapNotification" Value="0"/>
+    <Property Name="MapOpenedPostSpawn" Value="false"/>
+  </Object>
+  <Object Id="pdlc_speed_trap_01" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="pdlc_speed_trap_02" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="pdlc_speed_trap_03" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="pdlc_speed_trap_04" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="pdlc_speed_trap_05" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="pdlc_speed_zone_01" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="pdlc_speed_zone_02" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="pdlc_speed_zone_03" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="pdlc_speed_zone_04" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="pdlc_speed_zone_05" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="race_encounter" Type="GameTimeState">
+    <Property Name="ActiveTime" Value="855.194"/>
+  </Object>
+  <Object Id="skills" Type="SkillsState">
+    <Property Name="SkillPointsTotal" Value="850437"/>
+    <Property Name="UnspentSkillPointsTotal" Value="48437"/>
+    <Property Name="CurrentSkillTokensTotal" Value="2"/>
+    <Property Name="BestSkillsCombo" Value="132775"/>
+  </Object>
+  <Object Id="speed_trap_01" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_02" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_03" Type="CameraState">
+    <Property Name="Discovered" Value="true"/>
+    <Property Name="Completed" Value="true"/>
+    <Property Name="PersonalBest" Value="86.2863"/>
+  </Object>
+  <Object Id="speed_trap_04" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_05" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_06" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_07" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_08" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_09" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_10" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_11" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_12" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_13" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_14" Type="CameraState">
+    <Property Name="Discovered" Value="true"/>
+    <Property Name="Completed" Value="true"/>
+    <Property Name="PersonalBest" Value="37.5306"/>
+  </Object>
+  <Object Id="speed_trap_15" Type="CameraState">
+    <Property Name="Discovered" Value="true"/>
+    <Property Name="Completed" Value="true"/>
+    <Property Name="PersonalBest" Value="43.754"/>
+  </Object>
+  <Object Id="speed_trap_16" Type="CameraState">
+    <Property Name="Discovered" Value="true"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_17" Type="CameraState">
+    <Property Name="Discovered" Value="true"/>
+    <Property Name="Completed" Value="true"/>
+    <Property Name="PersonalBest" Value="82.0829"/>
+  </Object>
+  <Object Id="speed_trap_18" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_19" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_20" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_21" Type="CameraState">
+    <Property Name="Discovered" Value="true"/>
+    <Property Name="Completed" Value="true"/>
+    <Property Name="PersonalBest" Value="76.9883"/>
+  </Object>
+  <Object Id="speed_trap_22" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_23" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_24" Type="CameraState">
+    <Property Name="Discovered" Value="true"/>
+    <Property Name="Completed" Value="true"/>
+    <Property Name="PersonalBest" Value="95.5637"/>
+  </Object>
+  <Object Id="speed_trap_25" Type="CameraState">
+    <Property Name="Discovered" Value="true"/>
+    <Property Name="Completed" Value="true"/>
+    <Property Name="PersonalBest" Value="17.9109"/>
+  </Object>
+  <Object Id="speed_trap_26" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_27" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_28" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_29" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_trap_30" Type="CameraState">
+    <Property Name="Discovered" Value="true"/>
+    <Property Name="Completed" Value="true"/>
+    <Property Name="PersonalBest" Value="69.5867"/>
+  </Object>
+  <Object Id="speed_zone_01" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_zone_02" Type="CameraState">
+    <Property Name="Discovered" Value="true"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_zone_03" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_zone_04" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_zone_05" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_zone_06" Type="CameraState">
+    <Property Name="Discovered" Value="true"/>
+    <Property Name="Completed" Value="true"/>
+    <Property Name="PersonalBest" Value="58.2201"/>
+  </Object>
+  <Object Id="speed_zone_07" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_zone_08" Type="CameraState">
+    <Property Name="Discovered" Value="true"/>
+    <Property Name="Completed" Value="true"/>
+    <Property Name="PersonalBest" Value="40.6438"/>
+  </Object>
+  <Object Id="speed_zone_09" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_zone_10" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_zone_11" Type="CameraState">
+    <Property Name="Discovered" Value="true"/>
+    <Property Name="Completed" Value="true"/>
+    <Property Name="PersonalBest" Value="41.2559"/>
+  </Object>
+  <Object Id="speed_zone_12" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_zone_13" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_zone_14" Type="CameraState">
+    <Property Name="Discovered" Value="true"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+  <Object Id="speed_zone_15" Type="CameraState">
+    <Property Name="Discovered" Value="false"/>
+    <Property Name="Completed" Value="false"/>
+    <Property Name="PersonalBest" Value="0"/>
+  </Object>
+</ObjectDictionary>

@@ -1,0 +1,107 @@
+UI\Controls\NotificationPopupControl.xaml	FH2MP	mediaoverride
+UI\Scenes\Anthem\AR_OpponentLabel.xaml	FH2MP	mediaoverride
+UI\Scenes\Anthem\A_ModOptions.xaml	MODS	mediaoverride
+UI\Scenes\Anthem\A_ModPage_01.xaml	MODS	mediaoverride
+UI\Scenes\Anthem\A_ModPage_02.xaml	MODS	mediaoverride
+UI\Scenes\Anthem\A_ModPage_04.xaml	MODS	mediaoverride
+UI\Scenes\Anthem\A_ModPage_06.xaml	MODS	mediaoverride
+UI\Scenes\Anthem\A_PauseMenu.xaml	MODS	mediaoverride
+UI\Scenes\Anthem\A_PauseOptions.xaml	MODS	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_09.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_09_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_0D.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_0D_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_0D_Sq.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_0D_Sq_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_1B.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_1B_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_20.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_20_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_20_Sq.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_20_Sq_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_21.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_21_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_22.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_22_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_25.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_25_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_26.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_26_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_27.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_27_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_28.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_28_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_41.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_41_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_43.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_43_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_44.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_44_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_45.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_45_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_46.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_46_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_47.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_47_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_48.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_48_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_49.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_49_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_4A.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_4A_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_4B.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_4B_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_4C.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_4C_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_4D.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_4D_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_50.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_50_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_51.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_51_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_52.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_52_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_53.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_53_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_54.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_54_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_56.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_56_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_57.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_57_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_58.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_58_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_59.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_59_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_5A.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_5A_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A0.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A0_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A0_Sq.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A0_Sq_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A1.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A1_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A1_Sq.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A1_Sq_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A2.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A2_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A3.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A3_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A4.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A4_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A5.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_A5_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_BC.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_BC_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_BE.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_BE_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_DB.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_DB_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_DD.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_DD_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_LeftRight.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_LeftRight_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_UpDown.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+UI\textures\data_bound\FH2MouseKeys\Key_UpDown_Large.swatchbin	FH2 Mouse & Keyboard	mediaoverride
+stateflow\global.xml	FH2MP	mediaoverride
+stateflow\pause.xml	MODS	mediaoverride

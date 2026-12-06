@@ -1,0 +1,52 @@
+<DynamicRenderSettings>
+  <FrameRate value="60"/>
+  <TilingScenario value="0"/>
+  <UITilingScenario value="0"/>
+  <TonemapAA value="0"/>
+  <TrackParticles value="1"/>
+  <CarDamage value="1"/>
+  <CarMaxDropParts value="16"/>
+  <CarDamageTextures value="1"/>
+  <CollidablesRender value="1"/>
+  <CollidableShadows value="1"/>
+  <ShadowMapResolution value="512"/>
+  <MaxHiDefShadows value="16"/>
+  <CarDrawAutovista value="0"/>
+  <CarDrawRenderedAO value="0"/>
+  <DepthOfField value="0"/>
+  <MotionBlur value="1"/>
+  <MotionBlurSamples value="16"/>
+  <CarLODThresholds lod1="2" lod2="4" lod3="6" count="25"/>
+  <CarFocusLODMinMax min="0" max="5"/>
+  <CarNonFocusLODMinMax min="0" max="5"/>
+  <CarLODTransDist near="30" far="50" veryfar="100" farthest="150"/>
+  <CarMinWheelLOD value="0"/>
+  <CarDigitalGaugeFrequency value="1"/>
+  <CarAICubemap value="2"/>
+  <CarMinMipBias value="0"/>
+  <CollidablesInMirror value="1"/>
+  <CrowdLoad value="1"/>
+  <CrowdLoadModels value="1"/>
+  <CrowdDraw value="1"/>
+  <CrowdDrawMirror value="1"/>
+  <CrowdDrawModels value="1"/>
+  <CrowdDrawSprites value="1"/>
+  <CrowdDrawShadows value="1"/>
+  <CrowdSpriteDistScale value="1"/>
+  <CrowdLODCountScales value="1"/>
+  <ParticleRateScale value="1"/>
+  <EnvMapFrequencyScale value="1"/>
+  <MaxCarsInMirror value="24"/>
+  <HalfRateMirror value="0"/>
+  <HalfRateBloom value="0"/>
+  <SoftParticles value="1"/>
+  <SkipShadowMapUnlessCockpit value="0"/>
+  <ExposureShiftScale value="1"/>
+  <EnableWindshieldReflections value="1"/>
+  <WindshieldReflectionResolution value="256"/>
+  <ForceMirrorRender value="0"/>
+  <Homespace value="0"/>
+  <ForceAnisoFiltering value="0"/>
+  <ParticleAlphaTestThresholds gs="0.03" ps="0.01"/>
+  <ParticleRateScaleForCars value="1.0"/>
+</DynamicRenderSettings>

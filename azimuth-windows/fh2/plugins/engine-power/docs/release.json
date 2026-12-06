@@ -1,0 +1,87 @@
+{
+  "version": "1.0.0",
+  "status": "experimental",
+  "dll": {
+    "bytes": 76800,
+    "sha256": "c6e49a50f406a5d29d9c915d890437c7d1689d07622fe0a23d74a4e1b7eea1dd",
+    "machine": "x86-64",
+    "exports": [
+      "FH2PluginInitialize",
+      "FH2PluginDatabaseUpdate"
+    ],
+    "imports": {
+      "KERNEL32.dll": [
+        "GetPrivateProfileIntW",
+        "GetTickCount64"
+      ]
+    }
+  },
+  "build": {
+    "compiler": "Zig 0.15.2",
+    "command": "python3 build.py <zig> --out <dir>",
+    "built_on": "Linux (cross-compiled)",
+    "second_build_identical": true
+  },
+  "tests": {
+    "ran": 87,
+    "failed": 0,
+    "skipped": 0,
+    "sqlite_version": "3.53.1",
+    "run_on_game_sqlite_3_6_19": false,
+    "real_engine_export_included": true,
+    "plugin_c_source_run_natively_on_linux_against_sqlite": true,
+    "dll_executed": false,
+    "real_database_run": true,
+    "real_database_swap_rows": 124494,
+    "real_database_cars": 353,
+    "model_seconds_modern_sqlite": 0.3,
+    "sort_seconds_modern_sqlite": 0.5
+  },
+  "model_check": {
+    "reference": "Data_Engine.EngineGraphingMaxTorque and EngineGraphingMaxPower",
+    "tolerance": 0.003,
+    "engines": 355,
+    "engines_agreeing_under_at_least_one_option": 75,
+    "agree_by_option": {
+      "none": {
+        "engines": 355,
+        "torque": 65,
+        "power": 6,
+        "both": 4
+      },
+      "single_turbo": {
+        "engines": 156,
+        "torque": 1,
+        "power": 0,
+        "both": 0
+      },
+      "twin_turbo": {
+        "engines": 174,
+        "torque": 2,
+        "power": 1,
+        "both": 1
+      },
+      "csc": {
+        "engines": 83,
+        "torque": 0,
+        "power": 0,
+        "both": 0
+      },
+      "dsc": {
+        "engines": 133,
+        "torque": 4,
+        "power": 2,
+        "both": 1
+      }
+    },
+    "note": "The other engines disagree; the data does not show which side is right for them. Results above about 1500 hp are unconfirmed.",
+    "quad_turbo": "no engine has the option: the game's table has no rows",
+    "same_on_export_and_real_database": true
+  },
+  "in_game_tested": false,
+  "release_metadata": {
+    "windows_version_info": true,
+    "signed": false,
+    "antivirus_checked": false
+  }
+}

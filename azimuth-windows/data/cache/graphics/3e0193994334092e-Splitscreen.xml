@@ -1,0 +1,14 @@
+<DynamicRenderSettings>
+  <FrameRate value="60"/>
+  <CarDamage value="1"/>
+  <CarDamageTextures value="1"/>
+  <CarMinWheelLOD value="1"/>
+  <ParticleRateScale value="0.25"/>
+  <EnvMapFrequencyScale value="0"/>
+  <SkipShadowMapUnlessCockpit value="0"/>
+  <ExposureShiftScale value="0.2"/>
+  <CarDigitalGaugeFrequency value="1"/>
+  <MotionBlur value="0"/>
+  <CrowdDraw value="0"/>
+  <CarMaxDropParts value="0"/>
+</DynamicRenderSettings>

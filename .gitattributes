@@ -1,0 +1,4 @@
+azimuth-windows/data/cache/*.bin filter=lfs diff=lfs merge=lfs -text
+azimuth-windows/data/cache/*.bin.next filter=lfs diff=lfs merge=lfs -text
+azimuth-windows/mods/Cache/fh2-db-all-swaps/*.sqlite filter=lfs diff=lfs merge=lfs -text
+azimuth-windows/data/cache/*.pack filter=lfs diff=lfs merge=lfs -text
